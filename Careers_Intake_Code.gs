@@ -43,7 +43,10 @@ function doPost(e) {
     if (keys.length > MAX_FIELDS) return json({ ok: false, error: "too many fields" });
 
     var row = { "Received": new Date(), "Status": "New" };
-    keys.forEach(function (k) { if (/^[A-Za-z][A-Za-z0-9_ ]{0,60}$/.test(k)) row[k] = cell(data[k]); });
+    keys.forEach(function (k) {
+      if (/^(Received|Status|Resume|ResumeName)$/.test(k)) return;   // set by this script only; a client value could plant a link in the alert email
+      if (/^[A-Za-z][A-Za-z0-9_ ]{0,60}$/.test(k)) row[k] = cell(data[k]);
+    });
 
     // Resume arrives as base64. Store it in Drive, keep only the link in the Sheet.
     if (body.resume && body.resume.b64) {
@@ -70,10 +73,15 @@ function saveResume(resume, first, last) {
 
   var safe = String((first || "") + "_" + (last || "applicant"))
                .replace(/[^\w.-]+/g, "_").replace(/^_+|_+$/g, "") || "applicant";
-  var ext  = (String(resume.name || "").match(/\.[A-Za-z0-9]{1,5}$/) || [""])[0];
+  // Only the types careers/index.html accepts; the file type comes from the extension, never from the uploader.
+  var TYPES = { ".pdf": "application/pdf", ".doc": "application/msword",
+                ".docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                ".txt": "text/plain", ".rtf": "application/rtf", ".pages": "application/vnd.apple.pages" };
+  var ext  = ((String(resume.name || "").match(/\.[A-Za-z0-9]{1,5}$/) || [""])[0]).toLowerCase();
+  if (!TYPES.hasOwnProperty(ext)) throw new Error("resume must be a PDF, Word, text, RTF or Pages file");
   var name = safe + "_" + Utilities.formatDate(new Date(), "America/Denver", "yyyy-MM-dd") + ext;
 
-  var blob = Utilities.newBlob(bytes, resume.type || "application/octet-stream", name);
+  var blob = Utilities.newBlob(bytes, TYPES[ext], name);
   var file = DriveApp.getFolderById(RESUME_FOLDER).createFile(blob);
   return { url: file.getUrl(), name: name };
 }

@@ -40,6 +40,7 @@ function doPost(e) {
 
     var row = { "Received": new Date(), "Status": "New" };
     keys.forEach(function (k) {
+      if (k === "Received" || k === "Status") return;   // set by this script only
       if (/^[A-Za-z][A-Za-z0-9_ ]{0,60}$/.test(k)) row[k] = cell(data[k]);
     });
 
