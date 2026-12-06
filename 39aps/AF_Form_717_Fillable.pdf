@@ -40,7 +40,7 @@ endobj
 >> /DA (/Helv 8 Tf 0 0 0 rg) /DV ( ) /F 4 /FT /Ch 
   /Ff 131072 /I [ 0 ] /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /Opt [ ( ) (Initial - Objectives and Expectations) (Midterm) (Ratee Requested) (Rater Initiated) ] /P 157 0 R /Rect [ 432 737 578 750 ] 
+>> /Opt [ ( ) (Initial - Objectives and Expectations) (Midterm) (Ratee Requested) (Rater Initiated) ] /P 172 0 R /Rect [ 432 737 578 750 ] 
   /Subtype /Widget /T (Type) /TU (Type of feedback) /Type /Annot /V ( )
 >>
 endobj
@@ -68,7 +68,7 @@ endobj
   /Ff 131072 /I [ 0 ] /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
 >> /Opt [ ( ) (AB) (Amn) (A1C) (SrA) (SSgt) (TSgt) (MSgt) (SMSgt) (CMSgt) 
-  (2d Lt) (1st Lt) (Capt) (Maj) (Lt Col) (Col) ] /P 157 0 R /Rect [ 74 730 124 744 ] 
+  (2d Lt) (1st Lt) (Capt) (Maj) (Lt Col) (Col) ] /P 172 0 R /Rect [ 74 730 124 744 ] 
   /Subtype /Widget /T (Grade) /TU (Ratee grade) /Type /Annot /V ( )
 >>
 endobj
@@ -92,7 +92,7 @@ endobj
 >> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 157 0 R /Rect [ 140 729 440 738 ] /Subtype /Widget 
+>> /MaxLen 100 /P 172 0 R /Rect [ 140 729 440 738 ] /Subtype /Widget 
   /T (Name) /TU (Ratee name \(LAST, FIRST MI\)) /Type /Annot /V ()
 >>
 endobj
@@ -128,7 +128,7 @@ endobj
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 157 0 R /Rect [ 30 702 458 717 ] /Subtype /Widget 
+>> /MaxLen 100 /P 172 0 R /Rect [ 30 702 458 717 ] /Subtype /Widget 
   /T (dutyTitle) /TU (dutyTitle) /Type /Annot /V ()
 >>
 endobj
@@ -153,7 +153,7 @@ endobj
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 157 0 R /Rect [ 462 702 582 717 ] /Subtype /Widget 
+>> /MaxLen 100 /P 172 0 R /Rect [ 462 702 582 717 ] /Subtype /Widget 
   /T (dafsc) /TU (dafsc) /Type /Annot /V ()
 >>
 endobj
@@ -162,13 +162,12 @@ endobj
 endobj
 23 0 obj
 <<
-/BBox [ 0 0 552 89 ] /Filter [ /FlateDecode ] /FormType 1 /Length 113 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 22 0 R>> >> 
+/BBox [ 0 0 552 69 ] /Filter [ /FlateDecode ] /FormType 1 /Length 113 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 22 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
 xúçA
-¬PD˜sä9Aö˛ˇSí≠•t’ÖEÍN∞.Ù¯Êò3â⁄á-¥‰r≠Qx<†TöQz∏·˛ø(˜*?… .≥Q›i{c∏|y⁄f‚ÖQ
-ª¨EF|J§Âägvı+ŒX∂?≤‚endstream
+¬PD˜sä9Aö˛ˇö≠•t’ÖEÍN∞.Ù¯Êò3â⁄á-¥‰ö¥F·ÒÄRiVDÈ¡„Ü˚ˇ¢‹W®8?… .≥Q}J§Ìç·ÚÂiõâF)Ï≤qO§Âägvı+ŒX∂?@‹endstream
 endobj
 24 0 obj
 <<
@@ -179,7 +178,7 @@ endobj
 >> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 4096 /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 157 0 R /Rect [ 30 600 582 689 ] /Subtype /Widget 
+>> /MaxLen 100 /P 172 0 R /Rect [ 30 620 582 689 ] /Subtype /Widget 
   /T (unitMissionDescription) /TU (Airman's role and duty expectations) /Type /Annot /V ()
 >>
 endobj
@@ -209,7 +208,7 @@ endobj
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 157 0 R /Rect [ 30 557 162 572 ] /Subtype /Widget 
+>> /MaxLen 100 /P 172 0 R /Rect [ 30 577 162 592 ] /Subtype /Widget 
   /T (fitnessScore) /TU (fitnessScore) /Type /Annot /V ()
 >>
 endobj
@@ -234,7 +233,7 @@ endobj
 >> /DA (/Helv 8 Tf 0 0 0 rg) /DV ( ) /F 4 /FT /Ch 
   /Ff 131072 /I [ 0 ] /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /Opt [ ( ) (Excellent) (Satisfactory) (Unsatisfactory) (Required - Not Current) ] /P 157 0 R /Rect [ 168 557 300 572 ] 
+>> /Opt [ ( ) (Excellent) (Satisfactory) (Unsatisfactory) (Required - Not Current) ] /P 172 0 R /Rect [ 168 577 300 592 ] 
   /Subtype /Widget /T (category) /TU (category) /Type /Annot /V ( )
 >>
 endobj
@@ -259,7 +258,7 @@ endobj
 >> /DA (/Helv 8 Tf 0 0 0 rg) /DV ( ) /F 4 /FT /Ch 
   /Ff 131072 /I [ 0 ] /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /Opt [ ( ) (N/A) (Medical Restriction) (Not Required) ] /P 157 0 R /Rect [ 306 557 438 572 ] 
+>> /Opt [ ( ) (N/A) (Medical Restriction) (Not Required) ] /P 172 0 R /Rect [ 306 577 438 592 ] 
   /Subtype /Widget /T (exemptions) /TU (exemptions) /Type /Annot /V ( )
 >>
 endobj
@@ -334,7 +333,7 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Rect [ 444 566 452 574 ] /Subtype /Widget /T (cardioChk) 
+>> /P 172 0 R /Rect [ 444 586 452 594 ] /Subtype /Widget /T (cardioChk) 
   /TU (Partial exemption: Cardio Resp) /Type /Annot /V /Off
 >>
 endobj
@@ -353,7 +352,7 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Rect [ 513 566 521 574 ] /Subtype /Widget /T (muscularChk) 
+>> /P 172 0 R /Rect [ 513 586 521 594 ] /Subtype /Widget /T (muscularChk) 
   /TU (Partial exemption: Muscular Strength) /Type /Annot /V /Off
 >>
 endobj
@@ -372,7 +371,7 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Rect [ 444 556 452 564 ] /Subtype /Widget /T (CoreChk) 
+>> /P 172 0 R /Rect [ 444 576 452 584 ] /Subtype /Widget /T (CoreChk) 
   /TU (Partial exemption: Core Endur) /Type /Annot /V /Off
 >>
 endobj
@@ -391,7 +390,7 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Rect [ 513 556 521 564 ] /Subtype /Widget /T (nhrChk) 
+>> /P 172 0 R /Rect [ 513 576 521 584 ] /Subtype /Widget /T (nhrChk) 
   /TU (Partial exemption: WHtR) /Type /Annot /V /Off
 >>
 endobj
@@ -419,7 +418,7 @@ endobj
 >> /DA (/Helv 8 Tf 0 0 0 rg) /DV (N/A) /F 4 /FT /Ch 
   /Ff 131072 /I [ 0 ] /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /Opt [ (N/A) (Required) ] /P 157 0 R /Rect [ 266 541.5 336 552.5 ] 
+>> /Opt [ (N/A) (Required) ] /P 172 0 R /Rect [ 266 561.5 336 572.5 ] 
   /Subtype /Widget /T (CFT) /TU (\(CFT\) Combat Fitness Test) /Type /Annot /V (N/A)
 >>
 endobj
@@ -444,7 +443,7 @@ endobj
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 157 0 R /Rect [ 30 515 162 530 ] /Subtype /Widget 
+>> /MaxLen 100 /P 172 0 R /Rect [ 30 535 162 550 ] /Subtype /Widget 
   /T (fitnessScoreCFT) /TU (fitnessScoreCFT) /Type /Annot /V ()
 >>
 endobj
@@ -469,7 +468,7 @@ endobj
 >> /DA (/Helv 8 Tf 0 0 0 rg) /DV ( ) /F 4 /FT /Ch 
   /Ff 131072 /I [ 0 ] /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /Opt [ ( ) (Excellent) (Satisfactory) (Unsatisfactory) (Required - Not Current) ] /P 157 0 R /Rect [ 168 515 300 530 ] 
+>> /Opt [ ( ) (Excellent) (Satisfactory) (Unsatisfactory) (Required - Not Current) ] /P 172 0 R /Rect [ 168 535 300 550 ] 
   /Subtype /Widget /T (categoryCFT) /TU (categoryCFT) /Type /Annot /V ( )
 >>
 endobj
@@ -494,7 +493,7 @@ endobj
 >> /DA (/Helv 8 Tf 0 0 0 rg) /DV ( ) /F 4 /FT /Ch 
   /Ff 131072 /I [ 0 ] /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /Opt [ ( ) (N/A) (Medical Restriction) (Not Required) ] /P 157 0 R /Rect [ 306 515 438 530 ] 
+>> /Opt [ ( ) (N/A) (Medical Restriction) (Not Required) ] /P 172 0 R /Rect [ 306 535 438 550 ] 
   /Subtype /Widget /T (fullExemptionsCFT) /TU (fullExemptionsCFT) /Type /Annot /V ( )
 >>
 endobj
@@ -518,7 +517,7 @@ endobj
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 157 0 R /Rect [ 444 515 582 530 ] /Subtype /Widget 
+>> /MaxLen 100 /P 172 0 R /Rect [ 444 535 582 550 ] /Subtype /Widget 
   /T (exemptionsCFT) /TU (exemptionsCFT) /Type /Annot /V ()
 >>
 endobj
@@ -543,7 +542,7 @@ endobj
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 157 0 R /Rect [ 30 487 162 502 ] /Subtype /Widget 
+>> /MaxLen 100 /P 172 0 R /Rect [ 30 507 162 522 ] /Subtype /Widget 
   /T (nextDueDate) /TU (nextDueDate) /Type /Annot /V ()
 >>
 endobj
@@ -568,7 +567,7 @@ endobj
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 157 0 R /Rect [ 168 487 300 502 ] /Subtype /Widget 
+>> /MaxLen 100 /P 172 0 R /Rect [ 168 507 300 522 ] /Subtype /Widget 
   /T (nextDueDateCFT) /TU (nextDueDateCFT) /Type /Annot /V ()
 >>
 endobj
@@ -592,16 +591,143 @@ endobj
 >> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 4096 /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 157 0 R /Rect [ 30 437 582 474 ] /Subtype /Widget 
+>> /MaxLen 100 /P 172 0 R /Rect [ 30 457 582 494 ] /Subtype /Widget 
   /T (additionalComments) /TU (Additional fitness comments) /Type /Annot /V ()
 >>
 endobj
 69 0 obj
-<<
-/FT /Btn /Ff 49154 /Kids [ 76 0 R 77 0 R 78 0 R 79 0 R 80 0 R 81 0 R ] /T (selfJobProficiency) /TU (JOB PROFICIENCY: UNSURE)
->>
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
 endobj
 70 0 obj
+<<
+/BBox [ 0 0 132 15 ] /Filter [ /FlateDecode ] /FormType 1 /Length 142 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 69 0 R>> >> 
+  /Subtype /Form /Type /XObject
+>>
+stream
+xú5MA
+¬@ºœ+Ê®ótì›J˜⁄RÍ•e¡TAT∞Ç˙|”ÇÅôÑd2#9.E…)Û÷ÑòçÛÅÅMúkŒŒÎ&8 »éÁ»U59πÏÖ™|ŸéÒÑäqÖeQsr…	˜Z¥’~∫ΩŸ∞¸<\◊AinZãﬂÓÿpÀrE_p@?v¯°Ú%îendstream
+endobj
+71 0 obj
+<<
+/AP <<
+/N 70 0 R
+>> /BS <<
+/S /S /W .6
+>> /DA (/Helv 8 Tf 0 0 0 rg) /DV ( ) /F 4 /FT /Ch 
+  /Ff 131072 /I [ 0 ] /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
+>> /Opt [ ( ) (Not Started) (Scheduled) (Completed) (Not Required) ] /P 172 0 R /Rect [ 30 414 162 429 ] 
+  /Subtype /Widget /T (sitStatus) /TU (Stress inoculation training status) /Type /Annot /V ( )
+>>
+endobj
+72 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
+endobj
+73 0 obj
+<<
+/BBox [ 0 0 132 15 ] /Filter [ /FlateDecode ] /FormType 1 /Length 111 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 72 0 R>> >> 
+  /Subtype /Form /Type /XObject
+>>
+stream
+xúçM
+¬PÑ˜sä9AÃœSö≠E∫ÍB<Åv'Xz¸Ê50_ ÃL$£%[™◊4“π.P*-\äGÆOºˆãÚ6AÂƒ_1ÿea“h≠P∂/˜?œÛH|`‚‹ÂYÛBYxWWˇ0·äÀ<bØendstream
+endobj
+74 0 obj
+<<
+/AP <<
+/N 73 0 R
+>> /BS <<
+/S /S /W .6
+>> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+  /Ff 0 /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
+>> /MaxLen 100 /P 172 0 R /Rect [ 168 414 300 429 ] /Subtype /Widget 
+  /T (sitDate) /TU (Date SIT completed) /Type /Annot /V ()
+>>
+endobj
+75 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
+endobj
+76 0 obj
+<<
+/BBox [ 0 0 132 15 ] /Filter [ /FlateDecode ] /FormType 1 /Length 111 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 75 0 R>> >> 
+  /Subtype /Form /Type /XObject
+>>
+stream
+xúçM
+¬PÑ˜sä9AÃœSö≠E∫ÍB<Åv'Xz¸Ê50_ ÃL$£%[™◊4“π.P*-\äGÆOºˆãÚ6AÂƒ_1ÿea“h≠P∂/˜?œÛH|`‚‹ÂYÛBYxWWˇ0·äÀ<bØendstream
+endobj
+77 0 obj
+<<
+/AP <<
+/N 76 0 R
+>> /BS <<
+/S /S /W .6
+>> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+  /Ff 0 /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
+>> /MaxLen 100 /P 172 0 R /Rect [ 306 414 438 429 ] /Subtype /Widget 
+  /T (sitNext) /TU (Next SIT scheduled) /Type /Annot /V ()
+>>
+endobj
+78 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
+endobj
+79 0 obj
+<<
+/BBox [ 0 0 138 15 ] /Filter [ /FlateDecode ] /FormType 1 /Length 143 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 78 0 R>> >> 
+  /Subtype /Form /Type /XObject
+>>
+stream
+xú5MA
+¬@ºœ+Ê®ót≥€’Óµ•‘K Ç/®ÇX¡
+ÍÛÕÃ$$ìI°%’…ykç…sπ¬—QC#∆ëÀÑÀ∫q<p≤„«8∞@√^jjmd≤™¸e;vƒ*û+B¥ıF&9„a^%a@õQ¶˚õÛ?¡¬uîﬁL£ÿm∆Ü[Ê˙å#˙±√ßW%ùendstream
+endobj
+80 0 obj
+<<
+/AP <<
+/N 79 0 R
+>> /BS <<
+/S /S /W .6
+>> /DA (/Helv 8 Tf 0 0 0 rg) /DV ( ) /F 4 /FT /Ch 
+  /Ff 131072 /I [ 0 ] /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
+>> /Opt [ ( ) (Deployed) (Not Yet Deployed) ] /P 172 0 R /Rect [ 444 414 582 429 ] 
+  /Subtype /Widget /T (sitDeployed) /TU (Deployment experience) /Type /Annot /V ( )
+>>
+endobj
+81 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
+endobj
+82 0 obj
+<<
+/BBox [ 0 0 552 31 ] /Filter [ /FlateDecode ] /FormType 1 /Length 112 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 81 0 R>> >> 
+  /Subtype /Form /Type /XObject
+>>
+stream
+xúç1
+QD˚9≈ú Ê'?≤i]d´-¡®ù‡ZËÒÕ70/f&í>Üí=’jMÍi‹P*#Lîﬁ∏›pˇ_îÁ*{~äŒ°à&ùÆÖ≤Ω±ª|yXg‚Ö&∆°ËYõ
+eπ‚Y]„√ÇéÎå	Eƒendstream
+endobj
+83 0 obj
+<<
+/AP <<
+/N 82 0 R
+>> /BS <<
+/S /S /W .6
+>> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+  /Ff 4096 /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
+>> /MaxLen 100 /P 172 0 R /Rect [ 30 370 582 401 ] /Subtype /Widget 
+  /T (sitExpectations) /TU (Stress inoculation training expectations) /Type /Annot /V ()
+>>
+endobj
+84 0 obj
+<<
+/FT /Btn /Ff 49154 /Kids [ 91 0 R 92 0 R 93 0 R 94 0 R 95 0 R 96 0 R ] /T (selfJobProficiency) /TU (JOB PROFICIENCY: UNSURE)
+>>
+endobj
+85 0 obj
 <<
 /BBox [ 0 0 9 9 ] /Filter [ /FlateDecode ] /FormType 1 /Length 423 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF] >> 
   /Subtype /Form /Type /XObject
@@ -612,7 +738,7 @@ xú]ìIr1E˜:O¿¬<ú¿k˚
 ≥§Ñtˆ⁄KéºÇÈTÒ~›∆åÆ›ùy†ã£C€“rÓU5Lò ‚9ìLJÒ/Ö“¡ YLﬁÍ≥©ªõ©¶:5{Ä)ŒµZÍ˘ê{`xû°ü,'Ò‹ƒË≤fË–±j>„!ªò0Ù√∏⁄FX’˝\1å
 ~ê”œ4{0t=€<è·î«£Õ–¿–∞Q˝?˝∑ıo”Îπ∞çendstream
 endobj
-71 0 obj
+86 0 obj
 <<
 /BBox [ 0 0 9 9 ] /Filter [ /FlateDecode ] /FormType 1 /Length 69 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF] >> 
   /Subtype /Form /Type /XObject
@@ -620,7 +746,7 @@ endobj
 stream
 xú+‰2THW0TpW–≥4 mbi`§,å-çä“Ä–ãR“∏¿‹ w†ûr=S0∂ B†l1W  ì\ìendstream
 endobj
-72 0 obj
+87 0 obj
 <<
 /BBox [ 0 0 9 9 ] /Filter [ /FlateDecode ] /FormType 1 /Length 423 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF] >> 
   /Subtype /Form /Type /XObject
@@ -630,7 +756,7 @@ xú]ìKn[1EÁ^ÖV ˇYÅ«…å6§É§Énøó
 `ªÅ òÔPW$E˙„¬ÎmÒ∫Æ]ÜÌ∆\¯-Q◊ı˘∂´±>¨ü:üØW˛.⁄~va¡˚ÁÚr˘Xõ˙æ°~˛|Ω^|ã±©ØÄº~/ﬂÌ¬ﬁ+7≥eËzgiÄYxjÅtVcë„qÒÃπ¡t÷ÓaNT–œU—Ÿ≈0\=‹¡lWJ3√Ä2I¿tµ/ŸAúá)ât-ﬁ°Ìnáâó!ow.\Bûs»ê,ﬁNQ»…û∑∂"R”M§=Ï+]Ÿi4•=ë‡,§'70’dŒÁSíˇ6…C 	åé%\Âëïl*âìw¥‚ΩÑ≈¶∏AÂ7ò%%§„k/9Ú
 :§S≈˚AtcR–ï£ª3tqth[ZŒª*£Ü	SY<gíI)æ‚•P:X#ã…cßÓn¶öÍ4‘Ï¶8◊j©ÁCÓÅ·yæ˝d9·àÁ%Fó5CáéUÛŸ≈‘:«Ñ´mÑU›œ√®0·9˝L„∞C◊≥ÕÛNyn¥6™Ô”ˇæ~·?ıÚ,á±Bendstream
 endobj
-73 0 obj
+88 0 obj
 <<
 /BBox [ 0 0 9 9 ] /Filter [ /FlateDecode ] /FormType 1 /Length 68 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF] >> 
   /Subtype /Form /Type /XObject
@@ -638,7 +764,7 @@ endobj
 stream
 xú+‰2THW0TpW–≥0bSCC madlj¨PîÆ` Ññ@Xî™ê∆e Êπ5î+ËôÇ±eãπct¯endstream
 endobj
-74 0 obj
+89 0 obj
 <<
 /BBox [ 0 0 9 9 ] /Filter [ /FlateDecode ] /FormType 1 /Length 422 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF] >> 
   /Subtype /Form /Type /XObject
@@ -647,7 +773,7 @@ stream
 xú]ìIn0E˜>ÖN pN‡ur£MÈ"È¢◊Ôßÿn ¶gë˛∏z[ºÆk∑·∫1æK‘u}æ-¬iúœÎÁeÛ˙˙º^·Ûw—ˆs./ó®˚~‡˘ÁÎı‚[åM}Ñ‡ı{9≤
 {Ø‹Ãñ°Î}îQ§f·©“Y9 åEé∆≈3‰—Yªá9Q¡BEgCpıp≥])ÕûI¶;®çx…Ê‚<LI§kÒmw;LºÈxªs!yéë°X<ü¢ëS=omE*î¶õH;zÿWπ≤”hZ{"¡Y(ˇNn`™…úœVíˇ6…C 	∆è%\ÂQïl*âSw¥‚ΩÑ≈¶πAÁ7à%%§£k/9ÓtHßä˜ÉË∆≤`*«ÔŒ<0≈Ò√ÿ“rﬁU=Lö ‚±I&•¯ óBÈ`eå*¶nlî∫ªôj∫”P≥òÊ\´•ûç‹ÀÛÛd9ÈàÁ%∆/kñ´Ê≥≤ã©uÃÑ´m´∫ü;ÜPa¬rÊô∆aÜ©gõÁúÚD¥Y6^ﬂ∑ˇ}˝¬ﬂÍÂ=O±ÿendstream
 endobj
-75 0 obj
+90 0 obj
 <<
 /BBox [ 0 0 9 9 ] /Filter [ /FlateDecode ] /FormType 1 /Length 70 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF] >> 
   /Subtype /Form /Type /XObject
@@ -656,1242 +782,1246 @@ stream
 xú+‰2THW0TpW–≥4bSCC madlj¨PîÆ` Ññ@Xî™ê∆•g® AAÓ@=Â
 z¶`lÑ@≈\Å í◊àendstream
 endobj
-76 0 obj
-<<
-/AP <<
-/D <<
-/Off 73 0 R /UNSURE 72 0 R
->> /N <<
-/Off 71 0 R /UNSURE 70 0 R
->> /R <<
-/Off 75 0 R /UNSURE 74 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 69 0 R /Rect [ 142 394 151 403 ] /Subtype /Widget /Type /Annot
->>
-endobj
-77 0 obj
-<<
-/AP <<
-/D <<
-/NEEDS_IMPROVEMENT 72 0 R /Off 73 0 R
->> /N <<
-/NEEDS_IMPROVEMENT 70 0 R /Off 71 0 R
->> /R <<
-/NEEDS_IMPROVEMENT 74 0 R /Off 75 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 69 0 R /Rect [ 215.3333 394 224.3333 403 ] /Subtype /Widget /Type /Annot
->>
-endobj
-78 0 obj
-<<
-/AP <<
-/D <<
-/DEVELOPING 72 0 R /Off 73 0 R
->> /N <<
-/DEVELOPING 70 0 R /Off 71 0 R
->> /R <<
-/DEVELOPING 74 0 R /Off 75 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 69 0 R /Rect [ 288.6667 394 297.6667 403 ] /Subtype /Widget /Type /Annot
->>
-endobj
-79 0 obj
-<<
-/AP <<
-/D <<
-/Off 73 0 R /PROFICIENT 72 0 R
->> /N <<
-/Off 71 0 R /PROFICIENT 70 0 R
->> /R <<
-/Off 75 0 R /PROFICIENT 74 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 69 0 R /Rect [ 362 394 371 403 ] /Subtype /Widget /Type /Annot
->>
-endobj
-80 0 obj
-<<
-/AP <<
-/D <<
-/HIGHLY_PROFICIENT 72 0 R /Off 73 0 R
->> /N <<
-/HIGHLY_PROFICIENT 70 0 R /Off 71 0 R
->> /R <<
-/HIGHLY_PROFICIENT 74 0 R /Off 75 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 69 0 R /Rect [ 435.3333 394 444.3333 403 ] /Subtype /Widget /Type /Annot
->>
-endobj
-81 0 obj
-<<
-/AP <<
-/D <<
-/EXCEPTIONALLY_SKILLED 72 0 R /Off 73 0 R
->> /N <<
-/EXCEPTIONALLY_SKILLED 70 0 R /Off 71 0 R
->> /R <<
-/EXCEPTIONALLY_SKILLED 74 0 R /Off 75 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 69 0 R /Rect [ 508.6667 394 517.6667 403 ] /Subtype /Widget /Type /Annot
->>
-endobj
-82 0 obj
-<<
-/FT /Btn /Ff 49154 /Kids [ 83 0 R 84 0 R 85 0 R 86 0 R 87 0 R 88 0 R ] /T (selfInitiative) /TU (INITIATIVE: UNSURE)
->>
-endobj
-83 0 obj
-<<
-/AP <<
-/D <<
-/Off 73 0 R /UNSURE 72 0 R
->> /N <<
-/Off 71 0 R /UNSURE 70 0 R
->> /R <<
-/Off 75 0 R /UNSURE 74 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 82 0 R /Rect [ 142 382 151 391 ] /Subtype /Widget /Type /Annot
->>
-endobj
-84 0 obj
-<<
-/AP <<
-/D <<
-/NEEDS_IMPROVEMENT 72 0 R /Off 73 0 R
->> /N <<
-/NEEDS_IMPROVEMENT 70 0 R /Off 71 0 R
->> /R <<
-/NEEDS_IMPROVEMENT 74 0 R /Off 75 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 82 0 R /Rect [ 215.3333 382 224.3333 391 ] /Subtype /Widget /Type /Annot
->>
-endobj
-85 0 obj
-<<
-/AP <<
-/D <<
-/DEVELOPING 72 0 R /Off 73 0 R
->> /N <<
-/DEVELOPING 70 0 R /Off 71 0 R
->> /R <<
-/DEVELOPING 74 0 R /Off 75 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 82 0 R /Rect [ 288.6667 382 297.6667 391 ] /Subtype /Widget /Type /Annot
->>
-endobj
-86 0 obj
-<<
-/AP <<
-/D <<
-/Off 73 0 R /PROFICIENT 72 0 R
->> /N <<
-/Off 71 0 R /PROFICIENT 70 0 R
->> /R <<
-/Off 75 0 R /PROFICIENT 74 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 82 0 R /Rect [ 362 382 371 391 ] /Subtype /Widget /Type /Annot
->>
-endobj
-87 0 obj
-<<
-/AP <<
-/D <<
-/HIGHLY_PROFICIENT 72 0 R /Off 73 0 R
->> /N <<
-/HIGHLY_PROFICIENT 70 0 R /Off 71 0 R
->> /R <<
-/HIGHLY_PROFICIENT 74 0 R /Off 75 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 82 0 R /Rect [ 435.3333 382 444.3333 391 ] /Subtype /Widget /Type /Annot
->>
-endobj
-88 0 obj
-<<
-/AP <<
-/D <<
-/EXCEPTIONALLY_SKILLED 72 0 R /Off 73 0 R
->> /N <<
-/EXCEPTIONALLY_SKILLED 70 0 R /Off 71 0 R
->> /R <<
-/EXCEPTIONALLY_SKILLED 74 0 R /Off 75 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 82 0 R /Rect [ 508.6667 382 517.6667 391 ] /Subtype /Widget /Type /Annot
->>
-endobj
-89 0 obj
-<<
-/FT /Btn /Ff 49154 /Kids [ 90 0 R 91 0 R 92 0 R 93 0 R 94 0 R 95 0 R ] /T (selfAdaptability) /TU (ADAPTABILITY: UNSURE)
->>
-endobj
-90 0 obj
-<<
-/AP <<
-/D <<
-/Off 73 0 R /UNSURE 72 0 R
->> /N <<
-/Off 71 0 R /UNSURE 70 0 R
->> /R <<
-/Off 75 0 R /UNSURE 74 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 89 0 R /Rect [ 142 370 151 379 ] /Subtype /Widget /Type /Annot
->>
-endobj
 91 0 obj
 <<
 /AP <<
 /D <<
-/NEEDS_IMPROVEMENT 72 0 R /Off 73 0 R
+/Off 88 0 R /UNSURE 87 0 R
 >> /N <<
-/NEEDS_IMPROVEMENT 70 0 R /Off 71 0 R
+/Off 86 0 R /UNSURE 85 0 R
 >> /R <<
-/NEEDS_IMPROVEMENT 74 0 R /Off 75 0 R
+/Off 90 0 R /UNSURE 89 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 89 0 R /Rect [ 215.3333 370 224.3333 379 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 84 0 R /Rect [ 142 327 151 336 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 92 0 obj
 <<
 /AP <<
 /D <<
-/DEVELOPING 72 0 R /Off 73 0 R
+/NEEDS_IMPROVEMENT 87 0 R /Off 88 0 R
 >> /N <<
-/DEVELOPING 70 0 R /Off 71 0 R
+/NEEDS_IMPROVEMENT 85 0 R /Off 86 0 R
 >> /R <<
-/DEVELOPING 74 0 R /Off 75 0 R
+/NEEDS_IMPROVEMENT 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 89 0 R /Rect [ 288.6667 370 297.6667 379 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 84 0 R /Rect [ 215.3333 327 224.3333 336 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 93 0 obj
 <<
 /AP <<
 /D <<
-/Off 73 0 R /PROFICIENT 72 0 R
+/DEVELOPING 87 0 R /Off 88 0 R
 >> /N <<
-/Off 71 0 R /PROFICIENT 70 0 R
+/DEVELOPING 85 0 R /Off 86 0 R
 >> /R <<
-/Off 75 0 R /PROFICIENT 74 0 R
+/DEVELOPING 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 89 0 R /Rect [ 362 370 371 379 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 84 0 R /Rect [ 288.6667 327 297.6667 336 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 94 0 obj
 <<
 /AP <<
 /D <<
-/HIGHLY_PROFICIENT 72 0 R /Off 73 0 R
+/Off 88 0 R /PROFICIENT 87 0 R
 >> /N <<
-/HIGHLY_PROFICIENT 70 0 R /Off 71 0 R
+/Off 86 0 R /PROFICIENT 85 0 R
 >> /R <<
-/HIGHLY_PROFICIENT 74 0 R /Off 75 0 R
+/Off 90 0 R /PROFICIENT 89 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 89 0 R /Rect [ 435.3333 370 444.3333 379 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 84 0 R /Rect [ 362 327 371 336 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 95 0 obj
 <<
 /AP <<
 /D <<
-/EXCEPTIONALLY_SKILLED 72 0 R /Off 73 0 R
+/HIGHLY_PROFICIENT 87 0 R /Off 88 0 R
 >> /N <<
-/EXCEPTIONALLY_SKILLED 70 0 R /Off 71 0 R
+/HIGHLY_PROFICIENT 85 0 R /Off 86 0 R
 >> /R <<
-/EXCEPTIONALLY_SKILLED 74 0 R /Off 75 0 R
+/HIGHLY_PROFICIENT 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 89 0 R /Rect [ 508.6667 370 517.6667 379 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 84 0 R /Rect [ 435.3333 327 444.3333 336 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 96 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
+<<
+/AP <<
+/D <<
+/EXCEPTIONALLY_SKILLED 87 0 R /Off 88 0 R
+>> /N <<
+/EXCEPTIONALLY_SKILLED 85 0 R /Off 86 0 R
+>> /R <<
+/EXCEPTIONALLY_SKILLED 89 0 R /Off 90 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 84 0 R /Rect [ 508.6667 327 517.6667 336 ] /Subtype /Widget /Type /Annot
+>>
 endobj
 97 0 obj
 <<
-/BBox [ 0 0 552 23 ] /Filter [ /FlateDecode ] /FormType 1 /Length 111 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 96 0 R>> >> 
-  /Subtype /Form /Type /XObject
+/FT /Btn /Ff 49154 /Kids [ 98 0 R 99 0 R 100 0 R 101 0 R 102 0 R 103 0 R ] /T (selfInitiative) /TU (INITIATIVE: UNSURE)
 >>
-stream
-xúMK
-¬P‹œ)Êiö˜"fk)]ua<Å∫¨=æâ3Å0âV†Dµ<Gma‹P*›Mî÷∏ﬂpˇî€ï?©çE˜Q:ÕR“ˆ∆p˘Ú¥Nƒ£ãﬁ##Vπ¥\ÒÃÆZXp∆ºN¯	æendstream
 endobj
 98 0 obj
 <<
 /AP <<
-/N 97 0 R
->> /BS <<
-/S /S /W .6
->> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
-  /Ff 4096 /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 157 0 R /Rect [ 30 338 582 361 ] /Subtype /Widget 
-  /T (self_executingMission) /TU (EXECUTING THE MISSION self-assessment comments) /Type /Annot /V ()
+/D <<
+/Off 88 0 R /UNSURE 87 0 R
+>> /N <<
+/Off 86 0 R /UNSURE 85 0 R
+>> /R <<
+/Off 90 0 R /UNSURE 89 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 97 0 R /Rect [ 142 315 151 324 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 99 0 obj
 <<
-/FT /Btn /Ff 49154 /Kids [ 100 0 R 101 0 R 102 0 R 103 0 R 104 0 R 105 0 R ] /T (selfCollaboration) /TU (COLLABORATION: UNSURE)
+/AP <<
+/D <<
+/NEEDS_IMPROVEMENT 87 0 R /Off 88 0 R
+>> /N <<
+/NEEDS_IMPROVEMENT 85 0 R /Off 86 0 R
+>> /R <<
+/NEEDS_IMPROVEMENT 89 0 R /Off 90 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 97 0 R /Rect [ 215.3333 315 224.3333 324 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 100 0 obj
 <<
 /AP <<
 /D <<
-/Off 73 0 R /UNSURE 72 0 R
+/DEVELOPING 87 0 R /Off 88 0 R
 >> /N <<
-/Off 71 0 R /UNSURE 70 0 R
+/DEVELOPING 85 0 R /Off 86 0 R
 >> /R <<
-/Off 75 0 R /UNSURE 74 0 R
+/DEVELOPING 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 99 0 R /Rect [ 142 309 151 318 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 97 0 R /Rect [ 288.6667 315 297.6667 324 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 101 0 obj
 <<
 /AP <<
 /D <<
-/NEEDS_IMPROVEMENT 72 0 R /Off 73 0 R
+/Off 88 0 R /PROFICIENT 87 0 R
 >> /N <<
-/NEEDS_IMPROVEMENT 70 0 R /Off 71 0 R
+/Off 86 0 R /PROFICIENT 85 0 R
 >> /R <<
-/NEEDS_IMPROVEMENT 74 0 R /Off 75 0 R
+/Off 90 0 R /PROFICIENT 89 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 99 0 R /Rect [ 215.3333 309 224.3333 318 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 97 0 R /Rect [ 362 315 371 324 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 102 0 obj
 <<
 /AP <<
 /D <<
-/DEVELOPING 72 0 R /Off 73 0 R
+/HIGHLY_PROFICIENT 87 0 R /Off 88 0 R
 >> /N <<
-/DEVELOPING 70 0 R /Off 71 0 R
+/HIGHLY_PROFICIENT 85 0 R /Off 86 0 R
 >> /R <<
-/DEVELOPING 74 0 R /Off 75 0 R
+/HIGHLY_PROFICIENT 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 99 0 R /Rect [ 288.6667 309 297.6667 318 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 97 0 R /Rect [ 435.3333 315 444.3333 324 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 103 0 obj
 <<
 /AP <<
 /D <<
-/Off 73 0 R /PROFICIENT 72 0 R
+/EXCEPTIONALLY_SKILLED 87 0 R /Off 88 0 R
 >> /N <<
-/Off 71 0 R /PROFICIENT 70 0 R
+/EXCEPTIONALLY_SKILLED 85 0 R /Off 86 0 R
 >> /R <<
-/Off 75 0 R /PROFICIENT 74 0 R
+/EXCEPTIONALLY_SKILLED 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 99 0 R /Rect [ 362 309 371 318 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 97 0 R /Rect [ 508.6667 315 517.6667 324 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 104 0 obj
 <<
-/AP <<
-/D <<
-/HIGHLY_PROFICIENT 72 0 R /Off 73 0 R
->> /N <<
-/HIGHLY_PROFICIENT 70 0 R /Off 71 0 R
->> /R <<
-/HIGHLY_PROFICIENT 74 0 R /Off 75 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 99 0 R /Rect [ 435.3333 309 444.3333 318 ] /Subtype /Widget /Type /Annot
+/FT /Btn /Ff 49154 /Kids [ 105 0 R 106 0 R 107 0 R 108 0 R 109 0 R 110 0 R ] /T (selfAdaptability) /TU (ADAPTABILITY: UNSURE)
 >>
 endobj
 105 0 obj
 <<
 /AP <<
 /D <<
-/EXCEPTIONALLY_SKILLED 72 0 R /Off 73 0 R
+/Off 88 0 R /UNSURE 87 0 R
 >> /N <<
-/EXCEPTIONALLY_SKILLED 70 0 R /Off 71 0 R
+/Off 86 0 R /UNSURE 85 0 R
 >> /R <<
-/EXCEPTIONALLY_SKILLED 74 0 R /Off 75 0 R
+/Off 90 0 R /UNSURE 89 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 99 0 R /Rect [ 508.6667 309 517.6667 318 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 104 0 R /Rect [ 142 303 151 312 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 106 0 obj
 <<
-/FT /Btn /Ff 49154 /Kids [ 107 0 R 108 0 R 109 0 R 110 0 R 111 0 R 112 0 R ] /T (selfEmotionalIntelligence) /TU (EMOTIONAL INTELLIGENCE: UNSURE)
+/AP <<
+/D <<
+/NEEDS_IMPROVEMENT 87 0 R /Off 88 0 R
+>> /N <<
+/NEEDS_IMPROVEMENT 85 0 R /Off 86 0 R
+>> /R <<
+/NEEDS_IMPROVEMENT 89 0 R /Off 90 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 104 0 R /Rect [ 215.3333 303 224.3333 312 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 107 0 obj
 <<
 /AP <<
 /D <<
-/Off 73 0 R /UNSURE 72 0 R
+/DEVELOPING 87 0 R /Off 88 0 R
 >> /N <<
-/Off 71 0 R /UNSURE 70 0 R
+/DEVELOPING 85 0 R /Off 86 0 R
 >> /R <<
-/Off 75 0 R /UNSURE 74 0 R
+/DEVELOPING 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 106 0 R /Rect [ 142 297 151 306 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 104 0 R /Rect [ 288.6667 303 297.6667 312 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 108 0 obj
 <<
 /AP <<
 /D <<
-/NEEDS_IMPROVEMENT 72 0 R /Off 73 0 R
+/Off 88 0 R /PROFICIENT 87 0 R
 >> /N <<
-/NEEDS_IMPROVEMENT 70 0 R /Off 71 0 R
+/Off 86 0 R /PROFICIENT 85 0 R
 >> /R <<
-/NEEDS_IMPROVEMENT 74 0 R /Off 75 0 R
+/Off 90 0 R /PROFICIENT 89 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 106 0 R /Rect [ 215.3333 297 224.3333 306 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 104 0 R /Rect [ 362 303 371 312 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 109 0 obj
 <<
 /AP <<
 /D <<
-/DEVELOPING 72 0 R /Off 73 0 R
+/HIGHLY_PROFICIENT 87 0 R /Off 88 0 R
 >> /N <<
-/DEVELOPING 70 0 R /Off 71 0 R
+/HIGHLY_PROFICIENT 85 0 R /Off 86 0 R
 >> /R <<
-/DEVELOPING 74 0 R /Off 75 0 R
+/HIGHLY_PROFICIENT 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 106 0 R /Rect [ 288.6667 297 297.6667 306 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 104 0 R /Rect [ 435.3333 303 444.3333 312 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 110 0 obj
 <<
 /AP <<
 /D <<
-/Off 73 0 R /PROFICIENT 72 0 R
+/EXCEPTIONALLY_SKILLED 87 0 R /Off 88 0 R
 >> /N <<
-/Off 71 0 R /PROFICIENT 70 0 R
+/EXCEPTIONALLY_SKILLED 85 0 R /Off 86 0 R
 >> /R <<
-/Off 75 0 R /PROFICIENT 74 0 R
+/EXCEPTIONALLY_SKILLED 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 106 0 R /Rect [ 362 297 371 306 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 104 0 R /Rect [ 508.6667 303 517.6667 312 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 111 0 obj
-<<
-/AP <<
-/D <<
-/HIGHLY_PROFICIENT 72 0 R /Off 73 0 R
->> /N <<
-/HIGHLY_PROFICIENT 70 0 R /Off 71 0 R
->> /R <<
-/HIGHLY_PROFICIENT 74 0 R /Off 75 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 106 0 R /Rect [ 435.3333 297 444.3333 306 ] /Subtype /Widget /Type /Annot
->>
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
 endobj
 112 0 obj
 <<
-/AP <<
-/D <<
-/EXCEPTIONALLY_SKILLED 72 0 R /Off 73 0 R
->> /N <<
-/EXCEPTIONALLY_SKILLED 70 0 R /Off 71 0 R
->> /R <<
-/EXCEPTIONALLY_SKILLED 74 0 R /Off 75 0 R
+/BBox [ 0 0 552 19 ] /Filter [ /FlateDecode ] /FormType 1 /Length 113 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 111 0 R>> >> 
+  /Subtype /Form /Type /XObject
 >>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 106 0 R /Rect [ 508.6667 297 517.6667 306 ] /Subtype /Widget /Type /Annot
->>
+stream
+xúçA
+¬PD˜sä9Aö¸ˇSö≠•t’ÖEÍN∞.Ù¯Êò3â⁄á-¥‰ö¥F·ÒÄRÈ^Di¡„Ü˚ˇ¢‹W®å¸$+ª‹MmJ§Ìç·ÚÂiõâL
+ªºEFlL§Âägvı+ŒX∂?£Õendstream
 endobj
 113 0 obj
 <<
-/FT /Btn /Ff 49154 /Kids [ 114 0 R 115 0 R 116 0 R 117 0 R 118 0 R 119 0 R ] /T (selfCommunication) /TU (COMMUNICATION: UNSURE)
+/AP <<
+/N 112 0 R
+>> /BS <<
+/S /S /W .6
+>> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+  /Ff 4096 /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
+>> /MaxLen 100 /P 172 0 R /Rect [ 30 275 582 294 ] /Subtype /Widget 
+  /T (self_executingMission) /TU (EXECUTING THE MISSION self-assessment comments) /Type /Annot /V ()
 >>
 endobj
 114 0 obj
 <<
-/AP <<
-/D <<
-/Off 73 0 R /UNSURE 72 0 R
->> /N <<
-/Off 71 0 R /UNSURE 70 0 R
->> /R <<
-/Off 75 0 R /UNSURE 74 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 113 0 R /Rect [ 142 285 151 294 ] /Subtype /Widget /Type /Annot
+/FT /Btn /Ff 49154 /Kids [ 115 0 R 116 0 R 117 0 R 118 0 R 119 0 R 120 0 R ] /T (selfCollaboration) /TU (COLLABORATION: UNSURE)
 >>
 endobj
 115 0 obj
 <<
 /AP <<
 /D <<
-/NEEDS_IMPROVEMENT 72 0 R /Off 73 0 R
+/Off 88 0 R /UNSURE 87 0 R
 >> /N <<
-/NEEDS_IMPROVEMENT 70 0 R /Off 71 0 R
+/Off 86 0 R /UNSURE 85 0 R
 >> /R <<
-/NEEDS_IMPROVEMENT 74 0 R /Off 75 0 R
+/Off 90 0 R /UNSURE 89 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 113 0 R /Rect [ 215.3333 285 224.3333 294 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 114 0 R /Rect [ 142 246 151 255 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 116 0 obj
 <<
 /AP <<
 /D <<
-/DEVELOPING 72 0 R /Off 73 0 R
+/NEEDS_IMPROVEMENT 87 0 R /Off 88 0 R
 >> /N <<
-/DEVELOPING 70 0 R /Off 71 0 R
+/NEEDS_IMPROVEMENT 85 0 R /Off 86 0 R
 >> /R <<
-/DEVELOPING 74 0 R /Off 75 0 R
+/NEEDS_IMPROVEMENT 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 113 0 R /Rect [ 288.6667 285 297.6667 294 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 114 0 R /Rect [ 215.3333 246 224.3333 255 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 117 0 obj
 <<
 /AP <<
 /D <<
-/Off 73 0 R /PROFICIENT 72 0 R
+/DEVELOPING 87 0 R /Off 88 0 R
 >> /N <<
-/Off 71 0 R /PROFICIENT 70 0 R
+/DEVELOPING 85 0 R /Off 86 0 R
 >> /R <<
-/Off 75 0 R /PROFICIENT 74 0 R
+/DEVELOPING 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 113 0 R /Rect [ 362 285 371 294 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 114 0 R /Rect [ 288.6667 246 297.6667 255 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 118 0 obj
 <<
 /AP <<
 /D <<
-/HIGHLY_PROFICIENT 72 0 R /Off 73 0 R
+/Off 88 0 R /PROFICIENT 87 0 R
 >> /N <<
-/HIGHLY_PROFICIENT 70 0 R /Off 71 0 R
+/Off 86 0 R /PROFICIENT 85 0 R
 >> /R <<
-/HIGHLY_PROFICIENT 74 0 R /Off 75 0 R
+/Off 90 0 R /PROFICIENT 89 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 113 0 R /Rect [ 435.3333 285 444.3333 294 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 114 0 R /Rect [ 362 246 371 255 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 119 0 obj
 <<
 /AP <<
 /D <<
-/EXCEPTIONALLY_SKILLED 72 0 R /Off 73 0 R
+/HIGHLY_PROFICIENT 87 0 R /Off 88 0 R
 >> /N <<
-/EXCEPTIONALLY_SKILLED 70 0 R /Off 71 0 R
+/HIGHLY_PROFICIENT 85 0 R /Off 86 0 R
 >> /R <<
-/EXCEPTIONALLY_SKILLED 74 0 R /Off 75 0 R
+/HIGHLY_PROFICIENT 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 113 0 R /Rect [ 508.6667 285 517.6667 294 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 114 0 R /Rect [ 435.3333 246 444.3333 255 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 120 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
+<<
+/AP <<
+/D <<
+/EXCEPTIONALLY_SKILLED 87 0 R /Off 88 0 R
+>> /N <<
+/EXCEPTIONALLY_SKILLED 85 0 R /Off 86 0 R
+>> /R <<
+/EXCEPTIONALLY_SKILLED 89 0 R /Off 90 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 114 0 R /Rect [ 508.6667 246 517.6667 255 ] /Subtype /Widget /Type /Annot
+>>
 endobj
 121 0 obj
 <<
-/BBox [ 0 0 552 23 ] /Filter [ /FlateDecode ] /FormType 1 /Length 111 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 120 0 R>> >> 
-  /Subtype /Form /Type /XObject
+/FT /Btn /Ff 49154 /Kids [ 122 0 R 123 0 R 124 0 R 125 0 R 126 0 R 127 0 R ] /T (selfEmotionalIntelligence) /TU (EMOTIONAL INTELLIGENCE: UNSURE)
 >>
-stream
-xúMK
-¬P‹œ)Êiö˜"fk)]ua<Å∫¨=æâ3Å0âV†Dµ<Gma‹P*›Mî÷∏ﬂpˇî€ï?©çE˜Q:ÕR“ˆ∆p˘Ú¥Nƒ£ãﬁ##Vπ¥\ÒÃÆZXp∆ºN¯	æendstream
 endobj
 122 0 obj
 <<
 /AP <<
-/N 121 0 R
->> /BS <<
-/S /S /W .6
->> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
-  /Ff 4096 /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 157 0 R /Rect [ 30 253 582 276 ] /Subtype /Widget 
-  /T (self_leadingPeople) /TU (LEADING PEOPLE self-assessment comments) /Type /Annot /V ()
+/D <<
+/Off 88 0 R /UNSURE 87 0 R
+>> /N <<
+/Off 86 0 R /UNSURE 85 0 R
+>> /R <<
+/Off 90 0 R /UNSURE 89 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 121 0 R /Rect [ 142 234 151 243 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 123 0 obj
 <<
-/FT /Btn /Ff 49154 /Kids [ 124 0 R 125 0 R 126 0 R 127 0 R 128 0 R 129 0 R ] /T (selfStewardship) /TU (STEWARDSHIP: UNSURE)
+/AP <<
+/D <<
+/NEEDS_IMPROVEMENT 87 0 R /Off 88 0 R
+>> /N <<
+/NEEDS_IMPROVEMENT 85 0 R /Off 86 0 R
+>> /R <<
+/NEEDS_IMPROVEMENT 89 0 R /Off 90 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 121 0 R /Rect [ 215.3333 234 224.3333 243 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 124 0 obj
 <<
 /AP <<
 /D <<
-/Off 73 0 R /UNSURE 72 0 R
+/DEVELOPING 87 0 R /Off 88 0 R
 >> /N <<
-/Off 71 0 R /UNSURE 70 0 R
+/DEVELOPING 85 0 R /Off 86 0 R
 >> /R <<
-/Off 75 0 R /UNSURE 74 0 R
+/DEVELOPING 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 123 0 R /Rect [ 142 224 151 233 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 121 0 R /Rect [ 288.6667 234 297.6667 243 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 125 0 obj
 <<
 /AP <<
 /D <<
-/NEEDS_IMPROVEMENT 72 0 R /Off 73 0 R
+/Off 88 0 R /PROFICIENT 87 0 R
 >> /N <<
-/NEEDS_IMPROVEMENT 70 0 R /Off 71 0 R
+/Off 86 0 R /PROFICIENT 85 0 R
 >> /R <<
-/NEEDS_IMPROVEMENT 74 0 R /Off 75 0 R
+/Off 90 0 R /PROFICIENT 89 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 123 0 R /Rect [ 215.3333 224 224.3333 233 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 121 0 R /Rect [ 362 234 371 243 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 126 0 obj
 <<
 /AP <<
 /D <<
-/DEVELOPING 72 0 R /Off 73 0 R
+/HIGHLY_PROFICIENT 87 0 R /Off 88 0 R
 >> /N <<
-/DEVELOPING 70 0 R /Off 71 0 R
+/HIGHLY_PROFICIENT 85 0 R /Off 86 0 R
 >> /R <<
-/DEVELOPING 74 0 R /Off 75 0 R
+/HIGHLY_PROFICIENT 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 123 0 R /Rect [ 288.6667 224 297.6667 233 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 121 0 R /Rect [ 435.3333 234 444.3333 243 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 127 0 obj
 <<
 /AP <<
 /D <<
-/Off 73 0 R /PROFICIENT 72 0 R
+/EXCEPTIONALLY_SKILLED 87 0 R /Off 88 0 R
 >> /N <<
-/Off 71 0 R /PROFICIENT 70 0 R
+/EXCEPTIONALLY_SKILLED 85 0 R /Off 86 0 R
 >> /R <<
-/Off 75 0 R /PROFICIENT 74 0 R
+/EXCEPTIONALLY_SKILLED 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 123 0 R /Rect [ 362 224 371 233 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 121 0 R /Rect [ 508.6667 234 517.6667 243 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 128 0 obj
 <<
-/AP <<
-/D <<
-/HIGHLY_PROFICIENT 72 0 R /Off 73 0 R
->> /N <<
-/HIGHLY_PROFICIENT 70 0 R /Off 71 0 R
->> /R <<
-/HIGHLY_PROFICIENT 74 0 R /Off 75 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 123 0 R /Rect [ 435.3333 224 444.3333 233 ] /Subtype /Widget /Type /Annot
+/FT /Btn /Ff 49154 /Kids [ 129 0 R 130 0 R 131 0 R 132 0 R 133 0 R 134 0 R ] /T (selfCommunication) /TU (COMMUNICATION: UNSURE)
 >>
 endobj
 129 0 obj
 <<
 /AP <<
 /D <<
-/EXCEPTIONALLY_SKILLED 72 0 R /Off 73 0 R
+/Off 88 0 R /UNSURE 87 0 R
 >> /N <<
-/EXCEPTIONALLY_SKILLED 70 0 R /Off 71 0 R
+/Off 86 0 R /UNSURE 85 0 R
 >> /R <<
-/EXCEPTIONALLY_SKILLED 74 0 R /Off 75 0 R
+/Off 90 0 R /UNSURE 89 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 123 0 R /Rect [ 508.6667 224 517.6667 233 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 128 0 R /Rect [ 142 222 151 231 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 130 0 obj
 <<
-/FT /Btn /Ff 49154 /Kids [ 131 0 R 132 0 R 133 0 R 134 0 R 135 0 R 136 0 R ] /T (selfAccountability) /TU (ACCOUNTABILITY: UNSURE)
+/AP <<
+/D <<
+/NEEDS_IMPROVEMENT 87 0 R /Off 88 0 R
+>> /N <<
+/NEEDS_IMPROVEMENT 85 0 R /Off 86 0 R
+>> /R <<
+/NEEDS_IMPROVEMENT 89 0 R /Off 90 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 128 0 R /Rect [ 215.3333 222 224.3333 231 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 131 0 obj
 <<
 /AP <<
 /D <<
-/Off 73 0 R /UNSURE 72 0 R
+/DEVELOPING 87 0 R /Off 88 0 R
 >> /N <<
-/Off 71 0 R /UNSURE 70 0 R
+/DEVELOPING 85 0 R /Off 86 0 R
 >> /R <<
-/Off 75 0 R /UNSURE 74 0 R
+/DEVELOPING 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 130 0 R /Rect [ 142 212 151 221 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 128 0 R /Rect [ 288.6667 222 297.6667 231 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 132 0 obj
 <<
 /AP <<
 /D <<
-/NEEDS_IMPROVEMENT 72 0 R /Off 73 0 R
+/Off 88 0 R /PROFICIENT 87 0 R
 >> /N <<
-/NEEDS_IMPROVEMENT 70 0 R /Off 71 0 R
+/Off 86 0 R /PROFICIENT 85 0 R
 >> /R <<
-/NEEDS_IMPROVEMENT 74 0 R /Off 75 0 R
+/Off 90 0 R /PROFICIENT 89 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 130 0 R /Rect [ 215.3333 212 224.3333 221 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 128 0 R /Rect [ 362 222 371 231 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 133 0 obj
 <<
 /AP <<
 /D <<
-/DEVELOPING 72 0 R /Off 73 0 R
+/HIGHLY_PROFICIENT 87 0 R /Off 88 0 R
 >> /N <<
-/DEVELOPING 70 0 R /Off 71 0 R
+/HIGHLY_PROFICIENT 85 0 R /Off 86 0 R
 >> /R <<
-/DEVELOPING 74 0 R /Off 75 0 R
+/HIGHLY_PROFICIENT 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 130 0 R /Rect [ 288.6667 212 297.6667 221 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 128 0 R /Rect [ 435.3333 222 444.3333 231 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 134 0 obj
 <<
 /AP <<
 /D <<
-/Off 73 0 R /PROFICIENT 72 0 R
+/EXCEPTIONALLY_SKILLED 87 0 R /Off 88 0 R
 >> /N <<
-/Off 71 0 R /PROFICIENT 70 0 R
+/EXCEPTIONALLY_SKILLED 85 0 R /Off 86 0 R
 >> /R <<
-/Off 75 0 R /PROFICIENT 74 0 R
+/EXCEPTIONALLY_SKILLED 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 130 0 R /Rect [ 362 212 371 221 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 128 0 R /Rect [ 508.6667 222 517.6667 231 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 135 0 obj
-<<
-/AP <<
-/D <<
-/HIGHLY_PROFICIENT 72 0 R /Off 73 0 R
->> /N <<
-/HIGHLY_PROFICIENT 70 0 R /Off 71 0 R
->> /R <<
-/HIGHLY_PROFICIENT 74 0 R /Off 75 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 130 0 R /Rect [ 435.3333 212 444.3333 221 ] /Subtype /Widget /Type /Annot
->>
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
 endobj
 136 0 obj
 <<
-/AP <<
-/D <<
-/EXCEPTIONALLY_SKILLED 72 0 R /Off 73 0 R
->> /N <<
-/EXCEPTIONALLY_SKILLED 70 0 R /Off 71 0 R
->> /R <<
-/EXCEPTIONALLY_SKILLED 74 0 R /Off 75 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 130 0 R /Rect [ 508.6667 212 517.6667 221 ] /Subtype /Widget /Type /Annot
->>
-endobj
-137 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
-endobj
-138 0 obj
-<<
-/BBox [ 0 0 552 23 ] /Filter [ /FlateDecode ] /FormType 1 /Length 111 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 137 0 R>> >> 
+/BBox [ 0 0 552 19 ] /Filter [ /FlateDecode ] /FormType 1 /Length 113 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 135 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
-xúMK
-¬P‹œ)Êiö˜"fk)]ua<Å∫¨=æâ3Å0âV†Dµ<Gma‹P*›Mî÷∏ﬂpˇî€ï?©çE˜Q:ÕR“ˆ∆p˘Ú¥Nƒ£ãﬁ##Vπ¥\ÒÃÆZXp∆ºN¯	æendstream
+xúçA
+¬PD˜sä9Aö¸ˇSö≠•t’ÖEÍN∞.Ù¯Êò3â⁄á-¥‰ö¥F·ÒÄRÈ^Di¡„Ü˚ˇ¢‹W®å¸$+ª‹MmJ§Ìç·ÚÂiõâL
+ªºEFlL§Âägvı+ŒX∂?£Õendstream
 endobj
-139 0 obj
+137 0 obj
 <<
 /AP <<
-/N 138 0 R
+/N 136 0 R
 >> /BS <<
 /S /S /W .6
 >> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 4096 /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 157 0 R /Rect [ 30 180 582 203 ] /Subtype /Widget 
-  /T (self_managingResources) /TU (MANAGING RESOURCES self-assessment comments) /Type /Annot /V ()
+>> /MaxLen 100 /P 172 0 R /Rect [ 30 194 582 213 ] /Subtype /Widget 
+  /T (self_leadingPeople) /TU (LEADING PEOPLE self-assessment comments) /Type /Annot /V ()
+>>
+endobj
+138 0 obj
+<<
+/FT /Btn /Ff 49154 /Kids [ 139 0 R 140 0 R 141 0 R 142 0 R 143 0 R 144 0 R ] /T (selfStewardship) /TU (STEWARDSHIP: UNSURE)
+>>
+endobj
+139 0 obj
+<<
+/AP <<
+/D <<
+/Off 88 0 R /UNSURE 87 0 R
+>> /N <<
+/Off 86 0 R /UNSURE 85 0 R
+>> /R <<
+/Off 90 0 R /UNSURE 89 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 138 0 R /Rect [ 142 165 151 174 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 140 0 obj
 <<
-/FT /Btn /Ff 49154 /Kids [ 141 0 R 142 0 R 143 0 R 144 0 R 145 0 R 146 0 R ] /T (selfDecisionMaking) /TU (DECISION MAKING: UNSURE)
+/AP <<
+/D <<
+/NEEDS_IMPROVEMENT 87 0 R /Off 88 0 R
+>> /N <<
+/NEEDS_IMPROVEMENT 85 0 R /Off 86 0 R
+>> /R <<
+/NEEDS_IMPROVEMENT 89 0 R /Off 90 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 138 0 R /Rect [ 215.3333 165 224.3333 174 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 141 0 obj
 <<
 /AP <<
 /D <<
-/Off 73 0 R /UNSURE 72 0 R
+/DEVELOPING 87 0 R /Off 88 0 R
 >> /N <<
-/Off 71 0 R /UNSURE 70 0 R
+/DEVELOPING 85 0 R /Off 86 0 R
 >> /R <<
-/Off 75 0 R /UNSURE 74 0 R
+/DEVELOPING 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 140 0 R /Rect [ 142 151 151 160 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 138 0 R /Rect [ 288.6667 165 297.6667 174 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 142 0 obj
 <<
 /AP <<
 /D <<
-/NEEDS_IMPROVEMENT 72 0 R /Off 73 0 R
+/Off 88 0 R /PROFICIENT 87 0 R
 >> /N <<
-/NEEDS_IMPROVEMENT 70 0 R /Off 71 0 R
+/Off 86 0 R /PROFICIENT 85 0 R
 >> /R <<
-/NEEDS_IMPROVEMENT 74 0 R /Off 75 0 R
+/Off 90 0 R /PROFICIENT 89 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 140 0 R /Rect [ 215.3333 151 224.3333 160 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 138 0 R /Rect [ 362 165 371 174 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 143 0 obj
 <<
 /AP <<
 /D <<
-/DEVELOPING 72 0 R /Off 73 0 R
+/HIGHLY_PROFICIENT 87 0 R /Off 88 0 R
 >> /N <<
-/DEVELOPING 70 0 R /Off 71 0 R
+/HIGHLY_PROFICIENT 85 0 R /Off 86 0 R
 >> /R <<
-/DEVELOPING 74 0 R /Off 75 0 R
+/HIGHLY_PROFICIENT 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 140 0 R /Rect [ 288.6667 151 297.6667 160 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 138 0 R /Rect [ 435.3333 165 444.3333 174 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 144 0 obj
 <<
 /AP <<
 /D <<
-/Off 73 0 R /PROFICIENT 72 0 R
+/EXCEPTIONALLY_SKILLED 87 0 R /Off 88 0 R
 >> /N <<
-/Off 71 0 R /PROFICIENT 70 0 R
+/EXCEPTIONALLY_SKILLED 85 0 R /Off 86 0 R
 >> /R <<
-/Off 75 0 R /PROFICIENT 74 0 R
+/EXCEPTIONALLY_SKILLED 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 140 0 R /Rect [ 362 151 371 160 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 138 0 R /Rect [ 508.6667 165 517.6667 174 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 145 0 obj
 <<
-/AP <<
-/D <<
-/HIGHLY_PROFICIENT 72 0 R /Off 73 0 R
->> /N <<
-/HIGHLY_PROFICIENT 70 0 R /Off 71 0 R
->> /R <<
-/HIGHLY_PROFICIENT 74 0 R /Off 75 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 140 0 R /Rect [ 435.3333 151 444.3333 160 ] /Subtype /Widget /Type /Annot
+/FT /Btn /Ff 49154 /Kids [ 146 0 R 147 0 R 148 0 R 149 0 R 150 0 R 151 0 R ] /T (selfAccountability) /TU (ACCOUNTABILITY: UNSURE)
 >>
 endobj
 146 0 obj
 <<
 /AP <<
 /D <<
-/EXCEPTIONALLY_SKILLED 72 0 R /Off 73 0 R
+/Off 88 0 R /UNSURE 87 0 R
 >> /N <<
-/EXCEPTIONALLY_SKILLED 70 0 R /Off 71 0 R
+/Off 86 0 R /UNSURE 85 0 R
 >> /R <<
-/EXCEPTIONALLY_SKILLED 74 0 R /Off 75 0 R
+/Off 90 0 R /UNSURE 89 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 140 0 R /Rect [ 508.6667 151 517.6667 160 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 145 0 R /Rect [ 142 153 151 162 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 147 0 obj
 <<
-/FT /Btn /Ff 49154 /Kids [ 148 0 R 149 0 R 150 0 R 151 0 R 152 0 R 153 0 R ] /T (selfInnovation) /TU (INNOVATION: UNSURE)
+/AP <<
+/D <<
+/NEEDS_IMPROVEMENT 87 0 R /Off 88 0 R
+>> /N <<
+/NEEDS_IMPROVEMENT 85 0 R /Off 86 0 R
+>> /R <<
+/NEEDS_IMPROVEMENT 89 0 R /Off 90 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 145 0 R /Rect [ 215.3333 153 224.3333 162 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 148 0 obj
 <<
 /AP <<
 /D <<
-/Off 73 0 R /UNSURE 72 0 R
+/DEVELOPING 87 0 R /Off 88 0 R
 >> /N <<
-/Off 71 0 R /UNSURE 70 0 R
+/DEVELOPING 85 0 R /Off 86 0 R
 >> /R <<
-/Off 75 0 R /UNSURE 74 0 R
+/DEVELOPING 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 147 0 R /Rect [ 142 139 151 148 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 145 0 R /Rect [ 288.6667 153 297.6667 162 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 149 0 obj
 <<
 /AP <<
 /D <<
-/NEEDS_IMPROVEMENT 72 0 R /Off 73 0 R
+/Off 88 0 R /PROFICIENT 87 0 R
 >> /N <<
-/NEEDS_IMPROVEMENT 70 0 R /Off 71 0 R
+/Off 86 0 R /PROFICIENT 85 0 R
 >> /R <<
-/NEEDS_IMPROVEMENT 74 0 R /Off 75 0 R
+/Off 90 0 R /PROFICIENT 89 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 147 0 R /Rect [ 215.3333 139 224.3333 148 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 145 0 R /Rect [ 362 153 371 162 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 150 0 obj
 <<
 /AP <<
 /D <<
-/DEVELOPING 72 0 R /Off 73 0 R
+/HIGHLY_PROFICIENT 87 0 R /Off 88 0 R
 >> /N <<
-/DEVELOPING 70 0 R /Off 71 0 R
+/HIGHLY_PROFICIENT 85 0 R /Off 86 0 R
 >> /R <<
-/DEVELOPING 74 0 R /Off 75 0 R
+/HIGHLY_PROFICIENT 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 147 0 R /Rect [ 288.6667 139 297.6667 148 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 145 0 R /Rect [ 435.3333 153 444.3333 162 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 151 0 obj
 <<
 /AP <<
 /D <<
-/Off 73 0 R /PROFICIENT 72 0 R
+/EXCEPTIONALLY_SKILLED 87 0 R /Off 88 0 R
 >> /N <<
-/Off 71 0 R /PROFICIENT 70 0 R
+/EXCEPTIONALLY_SKILLED 85 0 R /Off 86 0 R
 >> /R <<
-/Off 75 0 R /PROFICIENT 74 0 R
+/EXCEPTIONALLY_SKILLED 89 0 R /Off 90 0 R
 >>
 >> /AS /Off /BS <<
 /S /S /W 1
 >> /F 4 /FT /Btn /H /N 
   /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 147 0 R /Rect [ 362 139 371 148 ] /Subtype /Widget /Type /Annot
+>> /P 172 0 R /Parent 145 0 R /Rect [ 508.6667 153 517.6667 162 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 152 0 obj
-<<
-/AP <<
-/D <<
-/HIGHLY_PROFICIENT 72 0 R /Off 73 0 R
->> /N <<
-/HIGHLY_PROFICIENT 70 0 R /Off 71 0 R
->> /R <<
-/HIGHLY_PROFICIENT 74 0 R /Off 75 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 147 0 R /Rect [ 435.3333 139 444.3333 148 ] /Subtype /Widget /Type /Annot
->>
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
 endobj
 153 0 obj
 <<
-/AP <<
-/D <<
-/EXCEPTIONALLY_SKILLED 72 0 R /Off 73 0 R
->> /N <<
-/EXCEPTIONALLY_SKILLED 70 0 R /Off 71 0 R
->> /R <<
-/EXCEPTIONALLY_SKILLED 74 0 R /Off 75 0 R
->>
->> /AS /Off /BS <<
-/S /S /W 1
->> /F 4 /FT /Btn /H /N 
-  /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
->> /P 157 0 R /Parent 147 0 R /Rect [ 508.6667 139 517.6667 148 ] /Subtype /Widget /Type /Annot
->>
-endobj
-154 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
-endobj
-155 0 obj
-<<
-/BBox [ 0 0 552 23 ] /Filter [ /FlateDecode ] /FormType 1 /Length 111 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 154 0 R>> >> 
+/BBox [ 0 0 552 19 ] /Filter [ /FlateDecode ] /FormType 1 /Length 113 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 152 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
-xúMK
-¬P‹œ)Êiö˜"fk)]ua<Å∫¨=æâ3Å0âV†Dµ<Gma‹P*›Mî÷∏ﬂpˇî€ï?©çE˜Q:ÕR“ˆ∆p˘Ú¥Nƒ£ãﬁ##Vπ¥\ÒÃÆZXp∆ºN¯	æendstream
+xúçA
+¬PD˜sä9Aö¸ˇSö≠•t’ÖEÍN∞.Ù¯Êò3â⁄á-¥‰ö¥F·ÒÄRÈ^Di¡„Ü˚ˇ¢‹W®å¸$+ª‹MmJ§Ìç·ÚÂiõâL
+ªºEFlL§Âägvı+ŒX∂?£Õendstream
 endobj
-156 0 obj
+154 0 obj
 <<
 /AP <<
-/N 155 0 R
+/N 153 0 R
 >> /BS <<
 /S /S /W .6
 >> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 4096 /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 157 0 R /Rect [ 30 107 582 130 ] /Subtype /Widget 
-  /T (self_improvingUnit) /TU (IMPROVING THE UNIT self-assessment comments) /Type /Annot /V ()
+>> /MaxLen 100 /P 172 0 R /Rect [ 30 125 582 144 ] /Subtype /Widget 
+  /T (self_managingResources) /TU (MANAGING RESOURCES self-assessment comments) /Type /Annot /V ()
+>>
+endobj
+155 0 obj
+<<
+/FT /Btn /Ff 49154 /Kids [ 156 0 R 157 0 R 158 0 R 159 0 R 160 0 R 161 0 R ] /T (selfDecisionMaking) /TU (DECISION MAKING: UNSURE)
+>>
+endobj
+156 0 obj
+<<
+/AP <<
+/D <<
+/Off 88 0 R /UNSURE 87 0 R
+>> /N <<
+/Off 86 0 R /UNSURE 85 0 R
+>> /R <<
+/Off 90 0 R /UNSURE 89 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 155 0 R /Rect [ 142 96 151 105 ] /Subtype /Widget /Type /Annot
 >>
 endobj
 157 0 obj
 <<
+/AP <<
+/D <<
+/NEEDS_IMPROVEMENT 87 0 R /Off 88 0 R
+>> /N <<
+/NEEDS_IMPROVEMENT 85 0 R /Off 86 0 R
+>> /R <<
+/NEEDS_IMPROVEMENT 89 0 R /Off 90 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 155 0 R /Rect [ 215.3333 96 224.3333 105 ] /Subtype /Widget /Type /Annot
+>>
+endobj
+158 0 obj
+<<
+/AP <<
+/D <<
+/DEVELOPING 87 0 R /Off 88 0 R
+>> /N <<
+/DEVELOPING 85 0 R /Off 86 0 R
+>> /R <<
+/DEVELOPING 89 0 R /Off 90 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 155 0 R /Rect [ 288.6667 96 297.6667 105 ] /Subtype /Widget /Type /Annot
+>>
+endobj
+159 0 obj
+<<
+/AP <<
+/D <<
+/Off 88 0 R /PROFICIENT 87 0 R
+>> /N <<
+/Off 86 0 R /PROFICIENT 85 0 R
+>> /R <<
+/Off 90 0 R /PROFICIENT 89 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 155 0 R /Rect [ 362 96 371 105 ] /Subtype /Widget /Type /Annot
+>>
+endobj
+160 0 obj
+<<
+/AP <<
+/D <<
+/HIGHLY_PROFICIENT 87 0 R /Off 88 0 R
+>> /N <<
+/HIGHLY_PROFICIENT 85 0 R /Off 86 0 R
+>> /R <<
+/HIGHLY_PROFICIENT 89 0 R /Off 90 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 155 0 R /Rect [ 435.3333 96 444.3333 105 ] /Subtype /Widget /Type /Annot
+>>
+endobj
+161 0 obj
+<<
+/AP <<
+/D <<
+/EXCEPTIONALLY_SKILLED 87 0 R /Off 88 0 R
+>> /N <<
+/EXCEPTIONALLY_SKILLED 85 0 R /Off 86 0 R
+>> /R <<
+/EXCEPTIONALLY_SKILLED 89 0 R /Off 90 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 155 0 R /Rect [ 508.6667 96 517.6667 105 ] /Subtype /Widget /Type /Annot
+>>
+endobj
+162 0 obj
+<<
+/FT /Btn /Ff 49154 /Kids [ 163 0 R 164 0 R 165 0 R 166 0 R 167 0 R 168 0 R ] /T (selfInnovation) /TU (INNOVATION: UNSURE)
+>>
+endobj
+163 0 obj
+<<
+/AP <<
+/D <<
+/Off 88 0 R /UNSURE 87 0 R
+>> /N <<
+/Off 86 0 R /UNSURE 85 0 R
+>> /R <<
+/Off 90 0 R /UNSURE 89 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 162 0 R /Rect [ 142 84 151 93 ] /Subtype /Widget /Type /Annot
+>>
+endobj
+164 0 obj
+<<
+/AP <<
+/D <<
+/NEEDS_IMPROVEMENT 87 0 R /Off 88 0 R
+>> /N <<
+/NEEDS_IMPROVEMENT 85 0 R /Off 86 0 R
+>> /R <<
+/NEEDS_IMPROVEMENT 89 0 R /Off 90 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 162 0 R /Rect [ 215.3333 84 224.3333 93 ] /Subtype /Widget /Type /Annot
+>>
+endobj
+165 0 obj
+<<
+/AP <<
+/D <<
+/DEVELOPING 87 0 R /Off 88 0 R
+>> /N <<
+/DEVELOPING 85 0 R /Off 86 0 R
+>> /R <<
+/DEVELOPING 89 0 R /Off 90 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 162 0 R /Rect [ 288.6667 84 297.6667 93 ] /Subtype /Widget /Type /Annot
+>>
+endobj
+166 0 obj
+<<
+/AP <<
+/D <<
+/Off 88 0 R /PROFICIENT 87 0 R
+>> /N <<
+/Off 86 0 R /PROFICIENT 85 0 R
+>> /R <<
+/Off 90 0 R /PROFICIENT 89 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 162 0 R /Rect [ 362 84 371 93 ] /Subtype /Widget /Type /Annot
+>>
+endobj
+167 0 obj
+<<
+/AP <<
+/D <<
+/HIGHLY_PROFICIENT 87 0 R /Off 88 0 R
+>> /N <<
+/HIGHLY_PROFICIENT 85 0 R /Off 86 0 R
+>> /R <<
+/HIGHLY_PROFICIENT 89 0 R /Off 90 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 162 0 R /Rect [ 435.3333 84 444.3333 93 ] /Subtype /Widget /Type /Annot
+>>
+endobj
+168 0 obj
+<<
+/AP <<
+/D <<
+/EXCEPTIONALLY_SKILLED 87 0 R /Off 88 0 R
+>> /N <<
+/EXCEPTIONALLY_SKILLED 85 0 R /Off 86 0 R
+>> /R <<
+/EXCEPTIONALLY_SKILLED 89 0 R /Off 90 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W 1
+>> /F 4 /FT /Btn /H /N 
+  /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ] /CA (4)
+>> /P 172 0 R /Parent 162 0 R /Rect [ 508.6667 84 517.6667 93 ] /Subtype /Widget /Type /Annot
+>>
+endobj
+169 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
+endobj
+170 0 obj
+<<
+/BBox [ 0 0 552 19 ] /Filter [ /FlateDecode ] /FormType 1 /Length 113 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 169 0 R>> >> 
+  /Subtype /Form /Type /XObject
+>>
+stream
+xúçA
+¬PD˜sä9Aö¸ˇSö≠•t’ÖEÍN∞.Ù¯Êò3â⁄á-¥‰ö¥F·ÒÄRÈ^Di¡„Ü˚ˇ¢‹W®å¸$+ª‹MmJ§Ìç·ÚÂiõâL
+ªºEFlL§Âägvı+ŒX∂?£Õendstream
+endobj
+171 0 obj
+<<
+/AP <<
+/N 170 0 R
+>> /BS <<
+/S /S /W .6
+>> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+  /Ff 4096 /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
+>> /MaxLen 100 /P 172 0 R /Rect [ 30 56 582 75 ] /Subtype /Widget 
+  /T (self_improvingUnit) /TU (IMPROVING THE UNIT self-assessment comments) /Type /Annot /V ()
+>>
+endobj
+172 0 obj
+<<
 /Annots [ 7 0 R 10 0 R 13 0 R 18 0 R 21 0 R 24 0 R 28 0 R 31 0 R 34 0 R 41 0 R 
   42 0 R 43 0 R 44 0 R 47 0 R 50 0 R 53 0 R 56 0 R 59 0 R 62 0 R 65 0 R 
-  68 0 R 76 0 R 77 0 R 78 0 R 79 0 R 80 0 R 81 0 R 83 0 R 84 0 R 85 0 R 
-  86 0 R 87 0 R 88 0 R 90 0 R 91 0 R 92 0 R 93 0 R 94 0 R 95 0 R 98 0 R 
-  100 0 R 101 0 R 102 0 R 103 0 R 104 0 R 105 0 R 107 0 R 108 0 R 109 0 R 110 0 R 
-  111 0 R 112 0 R 114 0 R 115 0 R 116 0 R 117 0 R 118 0 R 119 0 R 122 0 R 124 0 R 
-  125 0 R 126 0 R 127 0 R 128 0 R 129 0 R 131 0 R 132 0 R 133 0 R 134 0 R 135 0 R 
-  136 0 R 139 0 R 141 0 R 142 0 R 143 0 R 144 0 R 145 0 R 146 0 R 148 0 R 149 0 R 
-  150 0 R 151 0 R 152 0 R 153 0 R 156 0 R ] /Contents 198 0 R /MediaBox [ 0 0 612 792 ] /Parent 197 0 R /Resources <<
+  68 0 R 71 0 R 74 0 R 77 0 R 80 0 R 83 0 R 91 0 R 92 0 R 93 0 R 94 0 R 
+  95 0 R 96 0 R 98 0 R 99 0 R 100 0 R 101 0 R 102 0 R 103 0 R 105 0 R 106 0 R 
+  107 0 R 108 0 R 109 0 R 110 0 R 113 0 R 115 0 R 116 0 R 117 0 R 118 0 R 119 0 R 
+  120 0 R 122 0 R 123 0 R 124 0 R 125 0 R 126 0 R 127 0 R 129 0 R 130 0 R 131 0 R 
+  132 0 R 133 0 R 134 0 R 137 0 R 139 0 R 140 0 R 141 0 R 142 0 R 143 0 R 144 0 R 
+  146 0 R 147 0 R 148 0 R 149 0 R 150 0 R 151 0 R 154 0 R 156 0 R 157 0 R 158 0 R 
+  159 0 R 160 0 R 161 0 R 163 0 R 164 0 R 165 0 R 166 0 R 167 0 R 168 0 R 171 0 R ] /Contents 213 0 R /MediaBox [ 0 0 612 792 ] /Parent 212 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -1899,144 +2029,16 @@ endobj
 >> /Type /Page
 >>
 endobj
-158 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
-endobj
-159 0 obj
-<<
-/BBox [ 0 0 270 9 ] /Filter [ /FlateDecode ] /FormType 1 /Length 109 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 158 0 R>> >> 
-  /Subtype /Form /Type /XObject
->>
-stream
-xúå1ÉPCwü¬'HC>˙êµ˝â°U%N lH–°=>˘Xz∂"9OUo]-¢◊‰∆sÉRiù“y.XÔS˘.P…¸Ö'V,ª¥ÏÉh}Ò¯¸˘ú‚@#∆äÂ.>rç{,’ÒÇ∆i¿é‹endstream
-endobj
-160 0 obj
-<<
-/AP <<
-/N 159 0 R
->> /BS <<
-/S /S /W .6
->> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
-  /Ff 0 /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 194 0 R /Rect [ 290 729 560 738 ] /Subtype /Widget 
-  /T (Name_p2) /TU (Ratee name \(LAST, FIRST MI\)) /Type /Annot /V ()
->>
-endobj
-161 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
-endobj
-162 0 obj
-<<
-/BBox [ 0 0 552 68 ] /Filter [ /FlateDecode ] /FormType 1 /Length 114 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 161 0 R>> >> 
-  /Subtype /Form /Type /XObject
->>
-stream
-xúç±
-√@Cw}Öæ¿uÓŒ◊xm(ô2$Úm∑Bí°˝¸˙j–3Iœm(^\S¨^≥'/(ïfIîµÁÒ¿ÛQ.#T*?¡Ã&≥N
-Î5∂óıÀ€4;:Il≤‚©ÀÜwtµ#f‹ß?äŸendstream
-endobj
-163 0 obj
-<<
-/AP <<
-/N 162 0 R
->> /BS <<
-/S /S /W .6
->> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
-  /Ff 4096 /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 194 0 R /Rect [ 30 630 582 698 ] /Subtype /Widget 
-  /T (rater_executingMission) /TU (EXECUTING THE MISSION rater assessment) /Type /Annot /V ()
->>
-endobj
-164 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
-endobj
-165 0 obj
-<<
-/BBox [ 0 0 552 68 ] /Filter [ /FlateDecode ] /FormType 1 /Length 114 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 164 0 R>> >> 
-  /Subtype /Form /Type /XObject
->>
-stream
-xúç±
-√@Cw}Öæ¿uÓŒ◊xm(ô2$Úm∑Bí°˝¸˙j–3Iœm(^\S¨^≥'/(ïfIîµÁÒ¿ÛQ.#T*?¡Ã&≥N
-Î5∂óıÀ€4;:Il≤‚©ÀÜwtµ#f‹ß?äŸendstream
-endobj
-166 0 obj
-<<
-/AP <<
-/N 165 0 R
->> /BS <<
-/S /S /W .6
->> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
-  /Ff 4096 /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 194 0 R /Rect [ 30 546 582 614 ] /Subtype /Widget 
-  /T (rater_leadingPeople) /TU (LEADING PEOPLE rater assessment) /Type /Annot /V ()
->>
-endobj
-167 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
-endobj
-168 0 obj
-<<
-/BBox [ 0 0 552 68 ] /Filter [ /FlateDecode ] /FormType 1 /Length 114 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 167 0 R>> >> 
-  /Subtype /Form /Type /XObject
->>
-stream
-xúç±
-√@Cw}Öæ¿uÓŒ◊xm(ô2$Úm∑Bí°˝¸˙j–3Iœm(^\S¨^≥'/(ïfIîµÁÒ¿ÛQ.#T*?¡Ã&≥N
-Î5∂óıÀ€4;:Il≤‚©ÀÜwtµ#f‹ß?äŸendstream
-endobj
-169 0 obj
-<<
-/AP <<
-/N 168 0 R
->> /BS <<
-/S /S /W .6
->> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
-  /Ff 4096 /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 194 0 R /Rect [ 30 462 582 530 ] /Subtype /Widget 
-  /T (rater_managingResources) /TU (MANAGING RESOURCES rater assessment) /Type /Annot /V ()
->>
-endobj
-170 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
-endobj
-171 0 obj
-<<
-/BBox [ 0 0 552 68 ] /Filter [ /FlateDecode ] /FormType 1 /Length 114 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 170 0 R>> >> 
-  /Subtype /Form /Type /XObject
->>
-stream
-xúç±
-√@Cw}Öæ¿uÓŒ◊xm(ô2$Úm∑Bí°˝¸˙j–3Iœm(^\S¨^≥'/(ïfIîµÁÒ¿ÛQ.#T*?¡Ã&≥N
-Î5∂óıÀ€4;:Il≤‚©ÀÜwtµ#f‹ß?äŸendstream
-endobj
-172 0 obj
-<<
-/AP <<
-/N 171 0 R
->> /BS <<
-/S /S /W .6
->> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
-  /Ff 4096 /MK <<
-/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 194 0 R /Rect [ 30 378 582 446 ] /Subtype /Widget 
-  /T (rater_improvingUnit) /TU (IMPROVING THE UNIT rater assessment) /Type /Annot /V ()
->>
-endobj
 173 0 obj
 << /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
 endobj
 174 0 obj
 <<
-/BBox [ 0 0 552 37 ] /Filter [ /FlateDecode ] /FormType 1 /Length 113 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 173 0 R>> >> 
+/BBox [ 0 0 270 9 ] /Filter [ /FlateDecode ] /FormType 1 /Length 109 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 173 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
-xúç1¬PCwü¬'ÈœO!+U’©©'(lHîéﬂ¸FÚãŸéÑµ°D-π.jQ∏Ω†T∫Q⁄ô€äÁqQﬁ'®Ù¸%çMÓùTZüH€ß«ü◊y >Ë§∞…kdƒj"-ﬁŸ’>L∏aúÏ©Õendstream
+xúå1ÉPCwü¬'HC>˙êµ˝â°U%N lH–°=>˘Xz∂"9OUo]-¢◊‰∆sÉRiù“y.XÔS˘.P…¸Ö'V,ª¥ÏÉh}Ò¯¸˘ú‚@#∆äÂ.>rç{,’ÒÇ∆i¿é‹endstream
 endobj
 175 0 obj
 <<
@@ -2045,10 +2047,10 @@ endobj
 >> /BS <<
 /S /S /W .6
 >> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
-  /Ff 4096 /MK <<
+  /Ff 0 /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 194 0 R /Rect [ 30 314 582 351 ] /Subtype /Widget 
-  /T (proffGoals) /TU (Professional Goals) /Type /Annot /V ()
+>> /MaxLen 100 /P 209 0 R /Rect [ 290 729 560 738 ] /Subtype /Widget 
+  /T (Name_p2) /TU (Ratee name \(LAST, FIRST MI\)) /Type /Annot /V ()
 >>
 endobj
 176 0 obj
@@ -2056,11 +2058,13 @@ endobj
 endobj
 177 0 obj
 <<
-/BBox [ 0 0 552 37 ] /Filter [ /FlateDecode ] /FormType 1 /Length 113 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 176 0 R>> >> 
+/BBox [ 0 0 552 68 ] /Filter [ /FlateDecode ] /FormType 1 /Length 114 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 176 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
-xúç1¬PCwü¬'ÈœO!+U’©©'(lHîéﬂ¸FÚãŸéÑµ°D-π.jQ∏Ω†T∫Q⁄ô€äÁqQﬁ'®Ù¸%çMÓùTZüH€ß«ü◊y >Ë§∞…kdƒj"-ﬁŸ’>L∏aúÏ©Õendstream
+xúç±
+√@Cw}Öæ¿uÓŒ◊xm(ô2$Úm∑Bí°˝¸˙j–3Iœm(^\S¨^≥'/(ïfIîµÁÒ¿ÛQ.#T*?¡Ã&≥N
+Î5∂óıÀ€4;:Il≤‚©ÀÜwtµ#f‹ß?äŸendstream
 endobj
 178 0 obj
 <<
@@ -2071,8 +2075,8 @@ endobj
 >> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 4096 /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 194 0 R /Rect [ 30 266 582 303 ] /Subtype /Widget 
-  /T (personalGoals) /TU (Personal Goals) /Type /Annot /V ()
+>> /MaxLen 100 /P 209 0 R /Rect [ 30 630 582 698 ] /Subtype /Widget 
+  /T (rater_executingMission) /TU (EXECUTING THE MISSION rater assessment) /Type /Annot /V ()
 >>
 endobj
 179 0 obj
@@ -2080,11 +2084,13 @@ endobj
 endobj
 180 0 obj
 <<
-/BBox [ 0 0 552 37 ] /Filter [ /FlateDecode ] /FormType 1 /Length 113 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 179 0 R>> >> 
+/BBox [ 0 0 552 68 ] /Filter [ /FlateDecode ] /FormType 1 /Length 114 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 179 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
-xúç1¬PCwü¬'ÈœO!+U’©©'(lHîéﬂ¸FÚãŸéÑµ°D-π.jQ∏Ω†T∫Q⁄ô€äÁqQﬁ'®Ù¸%çMÓùTZüH€ß«ü◊y >Ë§∞…kdƒj"-ﬁŸ’>L∏aúÏ©Õendstream
+xúç±
+√@Cw}Öæ¿uÓŒ◊xm(ô2$Úm∑Bí°˝¸˙j–3Iœm(^\S¨^≥'/(ïfIîµÁÒ¿ÛQ.#T*?¡Ã&≥N
+Î5∂óıÀ€4;:Il≤‚©ÀÜwtµ#f‹ß?äŸendstream
 endobj
 181 0 obj
 <<
@@ -2095,8 +2101,8 @@ endobj
 >> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 4096 /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 194 0 R /Rect [ 30 218 582 255 ] /Subtype /Widget 
-  /T (additionalInfo) /TU (Additional Information) /Type /Annot /V ()
+>> /MaxLen 100 /P 209 0 R /Rect [ 30 546 582 614 ] /Subtype /Widget 
+  /T (rater_leadingPeople) /TU (LEADING PEOPLE rater assessment) /Type /Annot /V ()
 >>
 endobj
 182 0 obj
@@ -2104,13 +2110,13 @@ endobj
 endobj
 183 0 obj
 <<
-/BBox [ 0 0 552 43 ] /Filter [ /FlateDecode ] /FormType 1 /Length 111 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 182 0 R>> >> 
+/BBox [ 0 0 552 68 ] /Filter [ /FlateDecode ] /FormType 1 /Length 114 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 182 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
-xúMK
-¬P‹œ)ÊiöóàŸZJW]XO†ÓÎBèoû3Å0…÷AIOµ:Gmi‹P*#Lîﬁ∏ﬂpˇî€ï?•çù£8›J ˆ∆p˘Ú¥Nƒ£;√≥"ﬁseπ‚Y]}a¡Û:·
-äƒendstream
+xúç±
+√@Cw}Öæ¿uÓŒ◊xm(ô2$Úm∑Bí°˝¸˙j–3Iœm(^\S¨^≥'/(ïfIîµÁÒ¿ÛQ.#T*?¡Ã&≥N
+Î5∂óıÀ€4;:Il≤‚©ÀÜwtµ#f‹ß?äŸendstream
 endobj
 184 0 obj
 <<
@@ -2121,8 +2127,8 @@ endobj
 >> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 4096 /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 194 0 R /Rect [ 30 148 582 191 ] /Subtype /Widget 
-  /T (rateeExpectations) /TU (How rater can help me) /Type /Annot /V ()
+>> /MaxLen 100 /P 209 0 R /Rect [ 30 462 582 530 ] /Subtype /Widget 
+  /T (rater_managingResources) /TU (MANAGING RESOURCES rater assessment) /Type /Annot /V ()
 >>
 endobj
 185 0 obj
@@ -2130,11 +2136,13 @@ endobj
 endobj
 186 0 obj
 <<
-/BBox [ 0 0 225.84 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 114 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 185 0 R>> >> 
+/BBox [ 0 0 552 68 ] /Filter [ /FlateDecode ] /FormType 1 /Length 114 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 185 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
-xúç1ÉPCwü¬'!?•¸µ11P!qÇ∂[•“°=>	ñK—K,µ§(’´ZDØ•˜îJ≥ãÙŒˆ ˝ÅÁπRﬁ'®t¸≈,L'eAu‚…}—¨ﬁÊÅ¯†c⁄¨à„qÃÜw|Àí	∆y¿\AWendstream
+xúç±
+√@Cw}Öæ¿uÓŒ◊xm(ô2$Úm∑Bí°˝¸˙j–3Iœm(^\S¨^≥'/(ïfIîµÁÒ¿ÛQ.#T*?¡Ã&≥N
+Î5∂óıÀ€4;:Il≤‚©ÀÜwtµ#f‹ß?äŸendstream
 endobj
 187 0 obj
 <<
@@ -2142,11 +2150,11 @@ endobj
 /N 186 0 R
 >> /BS <<
 /S /S /W .6
->> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
-  /Ff 0 /MK <<
+>> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+  /Ff 4096 /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 194 0 R /Rect [ 32 116 257.84 133 ] /Subtype /Widget 
-  /T (rateeSignature) /TU (Ratee Signature) /Type /Annot /V ()
+>> /MaxLen 100 /P 209 0 R /Rect [ 30 378 582 446 ] /Subtype /Widget 
+  /T (rater_improvingUnit) /TU (IMPROVING THE UNIT rater assessment) /Type /Annot /V ()
 >>
 endobj
 188 0 obj
@@ -2154,11 +2162,11 @@ endobj
 endobj
 189 0 obj
 <<
-/BBox [ 0 0 225.84 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 114 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 188 0 R>> >> 
+/BBox [ 0 0 552 37 ] /Filter [ /FlateDecode ] /FormType 1 /Length 113 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 188 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
-xúç1ÉPCwü¬'!?•¸µ11P!qÇ∂[•“°=>	ñK—K,µ§(’´ZDØ•˜îJ≥ãÙŒˆ ˝ÅÁπRﬁ'®t¸≈,L'eAu‚…}—¨ﬁÊÅ¯†c⁄¨à„qÃÜw|Àí	∆y¿\AWendstream
+xúç1¬PCwü¬'ÈœO!+U’©©'(lHîéﬂ¸FÚãŸéÑµ°D-π.jQ∏Ω†T∫Q⁄ô€äÁqQﬁ'®Ù¸%çMÓùTZüH€ß«ü◊y >Ë§∞…kdƒj"-ﬁŸ’>L∏aúÏ©Õendstream
 endobj
 190 0 obj
 <<
@@ -2166,11 +2174,11 @@ endobj
 /N 189 0 R
 >> /BS <<
 /S /S /W .6
->> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
-  /Ff 0 /MK <<
+>> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+  /Ff 4096 /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 194 0 R /Rect [ 263.84 116 489.68 133 ] /Subtype /Widget 
-  /T (raterSignature) /TU (Rater Signature) /Type /Annot /V ()
+>> /MaxLen 100 /P 209 0 R /Rect [ 30 314 582 351 ] /Subtype /Widget 
+  /T (proffGoals) /TU (Professional Goals) /Type /Annot /V ()
 >>
 endobj
 191 0 obj
@@ -2178,12 +2186,11 @@ endobj
 endobj
 192 0 obj
 <<
-/BBox [ 0 0 82.32 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 118 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 191 0 R>> >> 
+/BBox [ 0 0 552 37 ] /Filter [ /FlateDecode ] /FormType 1 /Length 113 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 191 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
-xú]M9¬@Ï˝äyÅc{WŸuK•JÑƒÄâP¿Û±iêi∆ÖÁ`/	∞Wã”•∏aøë@–çã…
-mÿ/t˝~«ÖÑGºBí]π˝FÆy“pz„∞N†)íÕ9∆¥FGXŒtèﬁ\^h£yùË¨dRendstream
+xúç1¬PCwü¬'ÈœO!+U’©©'(lHîéﬂ¸FÚãŸéÑµ°D-π.jQ∏Ω†T∫Q⁄ô€äÁqQﬁ'®Ù¸%çMÓùTZüH€ß«ü◊y >Ë§∞…kdƒj"-ﬁŸ’>L∏aúÏ©Õendstream
 endobj
 193 0 obj
 <<
@@ -2191,17 +2198,140 @@ endobj
 /N 192 0 R
 >> /BS <<
 /S /S /W .6
->> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
-  /Ff 0 /MK <<
+>> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+  /Ff 4096 /MK <<
 /BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
->> /MaxLen 100 /P 194 0 R /Rect [ 495.68 116 578 133 ] /Subtype /Widget 
-  /T (signatureDate) /TU (Date) /Type /Annot /V ()
+>> /MaxLen 100 /P 209 0 R /Rect [ 30 266 582 303 ] /Subtype /Widget 
+  /T (personalGoals) /TU (Personal Goals) /Type /Annot /V ()
 >>
 endobj
 194 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
+endobj
+195 0 obj
 <<
-/Annots [ 160 0 R 163 0 R 166 0 R 169 0 R 172 0 R 175 0 R 178 0 R 181 0 R 184 0 R 187 0 R 
-  190 0 R 193 0 R ] /Contents 199 0 R /MediaBox [ 0 0 612 792 ] /Parent 197 0 R /Resources <<
+/BBox [ 0 0 552 37 ] /Filter [ /FlateDecode ] /FormType 1 /Length 113 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 194 0 R>> >> 
+  /Subtype /Form /Type /XObject
+>>
+stream
+xúç1¬PCwü¬'ÈœO!+U’©©'(lHîéﬂ¸FÚãŸéÑµ°D-π.jQ∏Ω†T∫Q⁄ô€äÁqQﬁ'®Ù¸%çMÓùTZüH€ß«ü◊y >Ë§∞…kdƒj"-ﬁŸ’>L∏aúÏ©Õendstream
+endobj
+196 0 obj
+<<
+/AP <<
+/N 195 0 R
+>> /BS <<
+/S /S /W .6
+>> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+  /Ff 4096 /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
+>> /MaxLen 100 /P 209 0 R /Rect [ 30 218 582 255 ] /Subtype /Widget 
+  /T (additionalInfo) /TU (Additional Information) /Type /Annot /V ()
+>>
+endobj
+197 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
+endobj
+198 0 obj
+<<
+/BBox [ 0 0 552 43 ] /Filter [ /FlateDecode ] /FormType 1 /Length 111 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 197 0 R>> >> 
+  /Subtype /Form /Type /XObject
+>>
+stream
+xúMK
+¬P‹œ)ÊiöóàŸZJW]XO†ÓÎBèoû3Å0…÷AIOµ:Gmi‹P*#Lîﬁ∏ﬂpˇî€ï?•çù£8›J ˆ∆p˘Ú¥Nƒ£;√≥"ﬁseπ‚Y]}a¡Û:·
+äƒendstream
+endobj
+199 0 obj
+<<
+/AP <<
+/N 198 0 R
+>> /BS <<
+/S /S /W .6
+>> /DA (/Helv 8 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+  /Ff 4096 /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
+>> /MaxLen 100 /P 209 0 R /Rect [ 30 148 582 191 ] /Subtype /Widget 
+  /T (rateeExpectations) /TU (How rater can help me) /Type /Annot /V ()
+>>
+endobj
+200 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
+endobj
+201 0 obj
+<<
+/BBox [ 0 0 225.84 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 114 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 200 0 R>> >> 
+  /Subtype /Form /Type /XObject
+>>
+stream
+xúç1ÉPCwü¬'!?•¸µ11P!qÇ∂[•“°=>	ñK—K,µ§(’´ZDØ•˜îJ≥ãÙŒˆ ˝ÅÁπRﬁ'®t¸≈,L'eAu‚…}—¨ﬁÊÅ¯†c⁄¨à„qÃÜw|Àí	∆y¿\AWendstream
+endobj
+202 0 obj
+<<
+/AP <<
+/N 201 0 R
+>> /BS <<
+/S /S /W .6
+>> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+  /Ff 0 /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
+>> /MaxLen 100 /P 209 0 R /Rect [ 32 116 257.84 133 ] /Subtype /Widget 
+  /T (rateeSignature) /TU (Ratee Signature) /Type /Annot /V ()
+>>
+endobj
+203 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
+endobj
+204 0 obj
+<<
+/BBox [ 0 0 225.84 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 114 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 203 0 R>> >> 
+  /Subtype /Form /Type /XObject
+>>
+stream
+xúç1ÉPCwü¬'!?•¸µ11P!qÇ∂[•“°=>	ñK—K,µ§(’´ZDØ•˜îJ≥ãÙŒˆ ˝ÅÁπRﬁ'®t¸≈,L'eAu‚…}—¨ﬁÊÅ¯†c⁄¨à„qÃÜw|Àí	∆y¿\AWendstream
+endobj
+205 0 obj
+<<
+/AP <<
+/N 204 0 R
+>> /BS <<
+/S /S /W .6
+>> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+  /Ff 0 /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
+>> /MaxLen 100 /P 209 0 R /Rect [ 263.84 116 489.68 133 ] /Subtype /Widget 
+  /T (raterSignature) /TU (Rater Signature) /Type /Annot /V ()
+>>
+endobj
+206 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 4 0 R >>
+endobj
+207 0 obj
+<<
+/BBox [ 0 0 82.32 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 118 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 206 0 R>> >> 
+  /Subtype /Form /Type /XObject
+>>
+stream
+xú]M9¬@Ï˝äyÅc{WŸuK•JÑƒÄâP¿Û±iêi∆ÖÁ`/	∞Wã”•∏aøë@–çã…
+mÿ/t˝~«ÖÑGºBí]π˝FÆy“pz„∞N†)íÕ9∆¥FGXŒtèﬁ\^h£yùË¨dRendstream
+endobj
+208 0 obj
+<<
+/AP <<
+/N 207 0 R
+>> /BS <<
+/S /S /W .6
+>> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+  /Ff 0 /MK <<
+/BC [ 0 0 0 ] /BG [ .933333 .94902 .980392 ]
+>> /MaxLen 100 /P 209 0 R /Rect [ 495.68 116 578 133 ] /Subtype /Widget 
+  /T (signatureDate) /TU (Date) /Type /Annot /V ()
+>>
+endobj
+209 0 obj
+<<
+/Annots [ 175 0 R 178 0 R 181 0 R 184 0 R 187 0 R 190 0 R 193 0 R 196 0 R 199 0 R 202 0 R 
+  205 0 R 208 0 R ] /Contents 214 0 R /MediaBox [ 0 0 612 792 ] /Parent 212 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -2209,37 +2339,37 @@ endobj
 >> /Type /Page
 >>
 endobj
-195 0 obj
+210 0 obj
 <<
-/AcroForm 200 0 R /PageMode /UseNone /Pages 197 0 R /Type /Catalog
+/AcroForm 215 0 R /PageMode /UseNone /Pages 212 0 R /Type /Catalog
 >>
 endobj
-196 0 obj
+211 0 obj
 <<
-/Author (anonymous) /CreationDate (D:20261205091602-07'00') /Creator (anonymous) /Keywords () /ModDate (D:20261205091602-07'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (anonymous) /CreationDate (D:20261206101112-07'00') /Creator (anonymous) /Keywords () /ModDate (D:20261206101112-07'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (unspecified) /Title (AF Form 717 - Performance Objectives and Feedback Form \(fillable\)) /Trapped /False
 >>
 endobj
-197 0 obj
+212 0 obj
 <<
-/Count 2 /Kids [ 157 0 R 194 0 R ] /Type /Pages
+/Count 2 /Kids [ 172 0 R 209 0 R ] /Type /Pages
 >>
 endobj
-198 0 obj
+213 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 3109
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3361
 >>
 stream
-GauI:D0MJZ'$&nm;p<oR\)!6jOUr&[qrSMB&iLS3^jXk!2brA>fhLj=45&J>q`>Dl*61Va@8WY,T>kL86]D"#UB(E3^5.0Op]b\:_RkU(Tho%r@06^F!k^WlIilft>6DY=1JnpdlO52J*Ul0!b&?brSAoOAk2Y(h!i#"MS,"AKMmKm2U&5;@?cBhhYV#@C%us#nB!@`AeZT3;35/F#l62!1a/"bd,b@5n((TO>3T,SR;3m8q1us`=rP?B,rkJmIdLem;O,eh]'Z:M?&EFZB#a&WLK6e5)%adVQ"%W:+CJK8@ZK>RJ72B+57.^69q<[*Z."C$t2[4(,s7_%+R/2Gd$fBLdq=2:/BT%?o(p]i(n\_j&+Vb57JD#$PK4fQ+:7-[cLsU^C^8#$GhEN`5]7=nH4e#(#j#e1K4`bpC@TrQPL4[k1VPK7mC)84*kU-""Eoo[03C"LAnbqfK&elW3658VREu[D`Y^N#E%PH%Y%e6)"`G,,%B46EGc=2T!+8I=23-?Nm&4*[.I05OTLHmHV>!=+aY"6>AVYn\][pb0hQ(tPFl\j<d3A.<&+2:/S`F-<m;.dA"m6-Fuh;Q0@-rBcGjf/_MeP^@1R:Ku+3E3LngoZmjNaNh1dD+Z$4\UbVH5D[b6bAi.;`T@0$>4SS0?Y(KR,f@+cVGWO.ecJ'iU=;/7q%]Io384aQt6!Xg"#K/i:?SbI675<>lB(nZi'fpqt4??2>D?Co=EBe=/aQ]A9foA\bQ98X6&IA"jXq!:?h-CAe+jb=6o26@bWS`/2<V4e;SnbUJ>qg/O)T?Qc[Naq\l6RAZaK*.`+>%+fPI5,t*Yg:C%!U=@-;Hd%u_56AF6\?TGCZYR2U@/7Q]8$HTQ,bNL+IRX^c66j_!q9+)CHjBCR!EJT^D9oWjVOR^chD&G!`]e`tUc\6&^HcL>qo1*egnm^d]]Q3!OO)8'R,0]W':.[-tW""M1qSub<\ML;J\$4=,&Jp^n-RIh9-lsdkhE#+`@t#'OAK2t1!)l)A3&1`CaW;65EIC3?D9I?mAb':N?js6"j,0nuiG0qWEiVjB/%9:HSV'SQp$0US>?tPg+ePrV?Zah)%-h4-e.'p$p'0aUIXQ3c1L!.b\!etagjS!3Y*rFij1IFt]IqS5?X2HkN(e!l:-#EckJrduHl(bWo9i;iCk"@sbXeST<,(qk)0%@6F-J`S-te2oZV!C+hLnaOp(kM]Hk_fA$Z!kBEeCF1;P^I#MN"4$\MA,-qLR+p;nf3cU\<;/pSn,6VCCn6jr\A'-J!BC#K"INg[0#9?ek%^9W>l0ED2&g"-uqH0OS&I<bqM.`q`g4[]2cankUQ*U&`Y.NqH)V+#i(6/f)fT`k2'Po1c%h:Ki5/>Vf.jbG.oc<Xu8VeA*e7b<g%$?oJ!%ZLW\3N@*dM_:]_E:X>HaDQ2'*gO1h?B@Q40Shk-5Tm[Qpg*9/F6c"rlJtg'P'iXXSg2YTbL1Gf8El7P&S+>n<)V4M<401hYrH3C8Es[cd*LtGaFs09=k'Hu+<3==YbSK\@]XY\fT&%2#OIcCt%f9nQ`\/rqs6ga'3tleg^VH,go\-Eb5Du,WEdn]bTAF.qRBrmp(.C0PQ>q3ZkU&!DM^%$7$`M3m].2k.*TdY!Kfq;!4Gp/@7#W!^]EW>DAfh[M3p)2/Vs("/q!tZ#>,,J'#"NYGMrHjO8Y1p=+icWlN/&Ll8UPmen#(a3rZ-HbV>+KEMeRba/e5s[=H+&j$\[X5Vr:[SJVf<^gqlCE*EER6O6fD&7<'191u&sKp%'lS`6O6''Nq2lYH9pgg,O@Q&08@`SYjAJG:'$07kl4_i_+\f8o`!('<Vsc4t=LYb-MV+CN]%IfcL][lZuiuLU^qG',C(oUOQhg>U0,W[G>_ehtGc<D1$HOo?$@E/qBqX6Pg;l)V;#=AB4!%!Y3n(!WFP/P:F?lH#X`M-tlE=1U#1D^WL1m@5K/_54'OKMUANDBHsquj0O1\7N]1'(kld.@^JFt`$e+H&u1H>8rR6H9k(Jl>DZ4ujs7sAW^^ZC/L)J"=^=Eb;484;D8]Ic'PD>.UQ=2dN']ER1>8C!A/(eaOjV0b77OQU-8O;rXiMpOf80o_gqA,.@pHG=W&>_klmUMphs;c<bo8Wk<[c_pBA:YV(!8G:oJtmH8<h40SkU9uOC)07US58aQk^pn$OF'P?=:n\,nJ#7+`(3)@OA!e/@KVXW`GFn1`p@FT-mB,Sg<h\(Urj@-!UYP*5Wi]O@9M^.^;>t2+cfeA7)/f+mN5Y8T9pUEY$8_5`o7Xg&XWNRLL\!Li#CSS@o(?IH2`J-tL3r72o21'ZF`LTP.iD!Ca9e(/VB#gOQ#[NFf6UCt/MI"j_kWd%T&WDJELQEhe]JaA'q4QeZ[JY2uNM2Cg`_TL*O27cSNaO4hTKc.\N>kT`$,e#7gP\ad?[JZ[?Q6V.a[SLuCe0[6VV2I`^BMR,7,d78(R7Ni^O)/W3L15aJlb%P:n.\g*m;]0H5<b2uNW@F<^T(+:u3jr@[9^OJ"A?)4[(^Fbo/B[%D(YLVUH(e(aUTqD20?f8c;Qsgt:ALhGqk.%,FfqZm`U+,R,YO%t[?Tc9&>?bYiS>)1#sQ:10)NZKi);aus28A,57Z-:cTieE)pcHE.$:KTL&oKqO$PrZ:?%+m=@0WANb_1lYs]P9N?tshc>a*M-C3"B3lh)i17$:Y3lh)aD(MCZG)l6XgK6cOGE+,Op*I]WhD@+CfV,*6pUK?B.l5n8XiulU]>kqR)jqjtFH?)\V9G$m]#XZ7XiulU]>schXiq?ImdVf*<cu0Zacr(cQ<q^+>e<AGMO1!IogUS,q@6%IrZBrMqLXrs\FjoP,<j+`ZP3r,((fVJ)2FS\Q7$Zu.`RQG=0)<rS>OsER<a[S1lCh(0^&!Z+=OO+>29Q>N_jaqGAfb&[FqO?6e%m_,9FkQkVtQX]7a,qK]'8gO!$<Yd0QJ-fL1giZ`aY_!P+45XUgeX+Sq`TK%,b!,D\Nq'1$Ba^*8@sEYC`RA7LHG@78r2=K@u)M6XZLMebeg&u1H=8dt$p=kj%gOVlY>ZWJ;K8dt$b=fd\;8dt$p=fd\>8ds0_(;Dt',rRKMUfuXC,S^gg%m,,R,6~>endstream
+GauI;>>s:t'$&o*'OCTVa;/bPU\gXL,NLRmOX3M\F4oQlJ-k'i2J\f,k1cN"d7?$##`LkQ<@5O_cYm_$m[bId^q_TI?8$3tNXPV9+@%=hf0HF/"[rj$306B!`K-"MfDM",$e2G.e1tl[>m#sg3"3h>S0*3oR4_l$S'S!6&1u2b]n><?.":7g0>KE[V&n8I"k/(R'WupK^rGn[orVtl(nsb$Zpiu#4_eAW2A$CY=>i^V@??-Ndc94f=@Ac`%RJNu!Fu)g+?Tc*JLq#P"pI=])eQ9g`=Pa#&5LR6T5a+VDc9\!Q:$eR'J+n$o]fn+q%j`0m\X1teqX2g+:j5+T]a+7q0$q%d.:!2#C=,G)\g&4L?VY9huYHnp.TF"(LN#1iuAZb'>o%llbUVS`bcMGNk&q'_0_=KIC<c`f+OGT^03^u1`oZE-OXZ*-F%NXR(hM&Jq>_-,T,P,q-b9("WY?$b/F$_oO*7;UD)9>mfiCSQ28-4hW%q0i:1.KB_9Cb`>),g5opGBY[$"99ACbb#'C?8ON1"VJBLZ4g\Ym3'_0>"^7)2X=0i:i;AVQHK4#7Al+Ep[iB4OB4;rA?T'K:IoQAng)RR\ii9W45TfKZV_W>75=pd?]YoaDR$`>(TS-OZW!?"&-]DXi,%7m.2ZC-/GY0as4q\4L-r[C_tO16;2L7>juVTB4<V6YePMP$JFhd,rYmdAYM^$j.p?e=o2p]''QH^!dPm;2d1mdh;G[4bim:?M-iE49"Wh-].Y>iUo@0'6+-B=_9mQA`e<Xeuf<X[.(;W%bNXrGh?BMPu>TDVMW;[2c6P)@Z1UcW`pgJ89,OZDbs#^tRL/D1p90[:M]&a-PUBY`<)%OW`XIj?GY8C!;8)&4=^VN6n=&7?f.0NWF/KJ$j-F4`IheVJ\]p9?/`?^Ehr:Iqc[YU/CA"_i]k,&/>MpGBW)-")%M^[RJ9T1i'cQ#t>Mli=JHX,gF'3Ai74*Fr\PM;V?"g5fSERJRYSF,Km(2O+OHhJljq(CX(M7L]L2Ta%]!An`d;pinAa;Ab'RVYUl:dgZ,X$in'qra=4$)=):r6SSd?WDWQ-jX/jndZK_5R<O;C6:`DcpG+^`N[m5`Clc]2$A-Md@2-kUah!>hYNiUoT>hs^2QY:q%Y3o@pL:%2_(tP/IoB@UV7G)ZEb9Ricra'<Fm>t58WRU'c11F`uB1mC(Oj9U\gJ4^hkD/#h3.D0A3]mlZW._QdH*P?=@Ok>HCdj,PTK0l/)X<?HG?IW.T\-%5=%;q`rR.Pqm?ct-C-MpR)pAECEd<#@>YGs']r*<U4"tMWmQcD9kmfOPk.9)FIM-Y7Fa;GV;^Uj(!M_r2i?6$cVV'3Mh_rb=cqDA_Y7F!)\F?$M2ib<-b@J0@O8.#:?%a+UA4_pTUDo03^Hu+oZE2WqN5[b[II6"(A\3)0DE?*ukE]\d$-t3HPWgKK1>]\m8],O!\ckM<6qNW5]HVRT?=f_a1CRp>o_IHj1#!i.jD),jY1NHX^[Gg9kq*5U]SAMn?"%br2;;N5\m)/j3is`kSI16ol]d%jS&ur4.X[)3@YUpk+&8Q9/9YPFT!J>TDJts?LROWjiq+a.e7-s?&PGGBqqWH^VZ![8Ep4*V=>'P<A\"p-Y`/./2iih$We4'\fi$^nPPP%\2QOr90jB$Xbu-P$q/eEHMs3)0KJthg=A8bN^t&'p^AMuO/M&U3k%):bSs:qWDKW6mg==<^E"n+<P9Bi13K"+Rj>grm?gquu/t_bi[biigITYCLf!(`PEc$F$c16=4"cMIH#8JSP@Ye[_)h-_R>esqO^I0Jm1Xrc*OC%k,+8]]^`](&NrHj>"S8^RU?f5+ZfC,;^T*>4kl2N$uJ,Xs88'WUE7Z8/$EIe0%ki#ndja$Ln(pc>U1s6P'F,)bbH/+u2/iFQ2<=fR_a#F<CQDC-Mbtcn'H5?.W!Is^>S?75o.Y?\/Nqg.o$DT0>O$a+?1rRFqi&!JTKob8E^]+>L-O'Mm3iR+XcC$nYif5GAMJrlT`QR(Vb&1V4jh.tXE-Q&A2#2KEbb55<a9?Wt6D0o:&i!uFjXHjX?]S++o$$hST7i]3!Z`ZaG]sdrc:<`IoD"g?Lm6n\QR7+EiE/>-F-WSofV@95%qO#T&]\nG+T&Z]8e^c?Rc4*87h:6F4g:AM]BM91Am"@V]'&UjbgoDeUQC7(J8]2XYI]g4U\,8(aeL/t^4^<%jp"AJT1/9CiRqFWL:Et/7MrO(%'ePXN+CEg1!5<3`(82!,XrfbQ5GI[=^mU]Ku?MOr=Ylafgq'4m7^uROW0.>aSI1%YiYCE'5M:o)8g8816PP=a=&8k+sT*0',brR>%AnaAs#pp'd=k?oo"baAg9'o[53qB7W(U`,/6i_XJZk1T$\D?b@6r'2q;oB5[Cuc;'=V;'n2Gs;ql)M-r[$+5`8dlk@sLCV5":I?XB3FUS6rg7%+oCb99PT=cOXI'J(*`8$JOEo8t"?&[+UaAZdS)Bf8ZH&Ts<P/<6J=IZDH)i?C6k&-a#)F<DaM'K[!VPu3"AVpq);St,++%Z]"3*(9%1.+E9@30XbKX$]`SX;spPfp+p=JQt4"$<aQ";$Z1mV..sB:t.48LJkC#j\XHhCPPe2CPuAq=Vg+B$_A-E0s*?S,C/t)NA=rf2j1L'\PYl"j[LG0Q5aC3+ZGQ]^YC5I2KC$F4-LUpj@4#:2:*[/nk):`G3K?K-uG_7&lZ!V-mLW";r9:n87g;5CR(%'RT2fp<2bade?:XMR#T6Zf$75a)7`T^M6&:%-C4?VRJ<(OQ:tPm7@$W[nomob5n]^W1c]&k3mL'X.qHe9XK(Q,F8XYS0PN[A=MHTf+BdiP0$f%Cc)c;W-@$k0b2W7u-uMY)3+f))V^TeXh09caM2'D"Qn2kt5na,.a<5QifD/UGaM`)[eKacJaSP^H1t(>ULsr6&;aG0k-0g;o0<$qCng,lL.pl0tlh)RhT\Pl5N7r]:3bIbP.b:bMM)o\E9.FIh&M(+t=XOX,EMBeDK4<4tB'^!746hW]bh1_eG$6$?11PN*fMMkg11PN-fMT\*AB+&GYbR66aGd71YX9u?KcNJp$Tl:?;qN7h/F8U*]t+6$ao@P4UTXu,8QFR1ZQVf-"ogdhEX9"MLdI%NMpj(7j)'VP(dcf'U*N;pa_UT!$mL'Lba>mD"F1oHb8\1n#q8AEo`jKZbuSs,^H0:D,@PX1SF'TJ8dF@bWT3aoP];ogC[^5+>JsADY'c#^70uI%PC!eSUB6H2AF2>RDTau]^pVe`2&C0n7p]r3oM(+@G\tS\?3f"!A\_JL]P_LBlG/[bG[49`PVK_KGTG=KPTagBn[bjN-j/)$ii1F@?6>'9NqQ#nG'4+bE:A@Gnob9~>endstream
 endobj
-199 0 obj
+214 0 obj
 <<
 /Filter [ /ASCII85Decode /FlateDecode ] /Length 2090
 >>
 stream
 Gau0D?!!dl&:O:SeD&9maWTIIcHEZC,ch+m9q64K]HAB?%Y6/VHMmMAh%1s]kcW;f-\+H`h7g@u\gn-/peesa>l^D7E9o'IW"@9@d3TfB+)$&Oh7(=>=W74LX`P=Xdu[O71SEWl+^VqhHg8G.%ps7\'&:,JZ5IoKO,kA+rYsimHuKC\%"36uL7s3r6_2'kdh+X]:OTorWQ;rSqUD:g+%WDj%LkidSC#=dUG3'k$K:5Ve;h3Mb('U)\<K%P`'+;&_A3:56Nomj4u@!672@L6+Ohe1h?Nd@J;(>W/-.%@0r4jN)<:8-#G84;HJj+3301`n*ZgjMF/80DE?prkf0,.K8!9_=5EIGPP#XURABe$J^lgdG1aLPeUM<u2gHZC1Spi^]DeGc[JBu)!UJIgV+]MA_-SDo/]n!iFmsushVE@\>a,DIokGAI<iNZrd)74_>=d.G4'e4]UIfdR]5VkX*\njR<pH18rRsn]J<W.DEeJU1hK:=^lRFKWSesWS]<F#nm*2>mV0/,GB.3n78;'rnu\&YPd5mPJ+<nVUqUOc!Y@:)2_8nl2\GO-!%8]M<n(Z&.R&!IR^:?K`!ROslN;S&poTC\egqfCRaa]r$1`TsDI'l$[sYL93pmU97"ZZV-Fb`U?7WlX*VX.-aOpI/ec[[<.=D3b'6CV3Uq0\-'CL;*22L^YU/3Uj,,J1sG1)q,qdk?[?`F:GoI5&Yt><a/?2?OL[/Q&V,n!--+t.A>Xt4cR-_#k<^[^,"h6QE"M!CK]6^QrEVX\(Alg\o(`6r(Du$/5'VApsl:fOS6Ht]\"J,@B\e0+d8:`HG12&66'H2L!CBj>3q5gGRm:#E!5?&_Ohq13JdKh&S4m*An"$H]Zuk!"P`H&ds+6rd<N>Z`R-@R/-KR7X5NoR8pGco8uC$T_j;!kCG_aD`2<j]K8)F4glPt20sJP-A]Pk0P`/`U[Ule_nTYss2F]-2Kb?`#E>Tq&`((hXlMKG"neDFALrgM<Rmab+\K/al?Q2^6I#j89P:hT-*i=k3^Ba(6+=<6",ToH,%#/:PNGQ`Icj#JH8d%)n(NQ<c(f9C^fc>>tZ^c$TT23=SH!LX5RZE\SNS*bM*K^^_N's+naZ"/)I7JRW+UPgMUsj=!,Opegkb`Zn.(X<15nmUCf,Q=E;0]>pBc+n\!MZ6l:)!rN5%$)ufpFW/Q5^d2Maq)m`dNY;=-lil&;1jO>>Dcqi?LFYU>>nYrM`U_N+aq0A-@!cpg%r._d2;/)0QfUc0R2O4(s2obY@^>C"t<dTd]_U),Bq.CVm+NFPYf&iP@]q?]6nnO=uq-ZB5#n8::-V)p=O'li]5:C$+H8jXX0N`b)-oIP50\1uAJAC:$VCE?+G@b)>9K-nO6d\MDfuHoF5hq+^CYb+&0B>8@!OJq[/tC9J\^UeS,Jn/PlP\%=\j">HSL"NL(XY_L-]JMg_]gA8J/YM`g5gnKBR1*iG\moB71eQ3G+NiL6+A5Jl9j%K/H;jR^b%`[_G0leAGi4K)eDIH3I*`+nRnpR1qQ@]'[cj#BG)l)$TB3:=n(^B+h=*u4\K%QE;9)oAfSj$mH\kk=3nY8?Vde<V2J-fn3Kjbm\6<sLB:O#eqQ'c)T@*+;W".#d+[S#h3W91=qaaiG0Dm%RU$RFhM]-6T.31oAJ<f73i/FmD,m23N2MKQ5A7L[p4hH;\`rdGIL$oTX-A/aG+T:S;Q_5p8\Ml^1"*..OXJ7Vc>X"qY_O_(l",lJ$Ng$13-IQE#uqq)ZNH_%k.Y3hjVOLIe\m"A0='c5F)i4OV0P*[]si_8o@0X/V6='>Jl,CD=`KQEVA'u,<d9i[K^J]aii4_l>4<bUG5iP@'`d\:L'cDoU(dhC==1bZ$U]g5FW@JH1kMR/a!7Df?W9nTesP\2Aof/jID8\nOsU6=h9&3.k]S9Mn)-t'IqiHWT?6\`^.!b6nIXK),'!]S5Z2+B/!=XNeK@4dUM\AO=GVqe?]NXXn,0s)57,/]2jEj`:Hi9hpfD]m"8bNp.FI[aaJT.cL%]%Wu?:$O:1T8.2u!euD+DurerI$S>Dm_Lk9EY5aT27eMjCT95r/RGg$CfuFdIf[hNb7X~>endstream
 endobj
-200 0 obj
+215 0 obj
 <<
 /DA (/Helv 0 Tf 0 g) /DR << /Encoding
 <<
@@ -2249,13 +2379,14 @@ endobj
 /Font << /Helv 5 0 R >>
 >> /Fields [ 7 0 R 10 0 R 13 0 R 18 0 R 21 0 R 24 0 R 28 0 R 31 0 R 34 0 R 41 0 R 
   42 0 R 43 0 R 44 0 R 47 0 R 50 0 R 53 0 R 56 0 R 59 0 R 62 0 R 65 0 R 
-  68 0 R 69 0 R 82 0 R 89 0 R 98 0 R 99 0 R 106 0 R 113 0 R 122 0 R 123 0 R 
-  130 0 R 139 0 R 140 0 R 147 0 R 156 0 R 160 0 R 163 0 R 166 0 R 169 0 R 172 0 R 
-  175 0 R 178 0 R 181 0 R 184 0 R 187 0 R 190 0 R 193 0 R ]
+  68 0 R 71 0 R 74 0 R 77 0 R 80 0 R 83 0 R 84 0 R 97 0 R 104 0 R 113 0 R 
+  114 0 R 121 0 R 128 0 R 137 0 R 138 0 R 145 0 R 154 0 R 155 0 R 162 0 R 171 0 R 
+  175 0 R 178 0 R 181 0 R 184 0 R 187 0 R 190 0 R 193 0 R 196 0 R 199 0 R 202 0 R 
+  205 0 R 208 0 R ]
 >>
 endobj
 xref
-0 201
+0 216
 0000000000 65535 f 
 0000000061 00000 n 
 0000000135 00000 n 
@@ -2326,147 +2457,162 @@ xref
 0000018872 00000 n 
 0000019213 00000 n 
 0000019535 00000 n 
-0000019682 00000 n 
-0000020301 00000 n 
-0000020565 00000 n 
-0000021184 00000 n 
-0000021447 00000 n 
-0000022065 00000 n 
-0000022330 00000 n 
-0000022668 00000 n 
-0000023049 00000 n 
-0000023409 00000 n 
-0000023759 00000 n 
-0000024140 00000 n 
-0000024533 00000 n 
-0000024671 00000 n 
-0000025009 00000 n 
-0000025390 00000 n 
-0000025750 00000 n 
-0000026100 00000 n 
-0000026481 00000 n 
-0000026874 00000 n 
-0000027016 00000 n 
-0000027354 00000 n 
-0000027735 00000 n 
-0000028095 00000 n 
-0000028445 00000 n 
-0000028826 00000 n 
-0000029219 00000 n 
-0000029318 00000 n 
-0000029657 00000 n 
-0000030001 00000 n 
-0000030151 00000 n 
-0000030490 00000 n 
-0000030872 00000 n 
-0000031233 00000 n 
-0000031584 00000 n 
-0000031966 00000 n 
-0000032360 00000 n 
-0000032528 00000 n 
-0000032868 00000 n 
-0000033251 00000 n 
-0000033613 00000 n 
-0000033965 00000 n 
-0000034348 00000 n 
-0000034743 00000 n 
-0000034894 00000 n 
-0000035234 00000 n 
-0000035617 00000 n 
-0000035979 00000 n 
-0000036331 00000 n 
-0000036714 00000 n 
-0000037109 00000 n 
-0000037209 00000 n 
-0000037550 00000 n 
-0000037886 00000 n 
-0000038033 00000 n 
-0000038373 00000 n 
-0000038756 00000 n 
-0000039118 00000 n 
-0000039470 00000 n 
-0000039853 00000 n 
-0000040248 00000 n 
-0000040401 00000 n 
-0000040741 00000 n 
-0000041124 00000 n 
-0000041486 00000 n 
-0000041838 00000 n 
-0000042221 00000 n 
-0000042616 00000 n 
-0000042716 00000 n 
-0000043057 00000 n 
-0000043401 00000 n 
-0000043555 00000 n 
-0000043895 00000 n 
-0000044278 00000 n 
-0000044640 00000 n 
-0000044992 00000 n 
-0000045375 00000 n 
-0000045770 00000 n 
-0000045915 00000 n 
-0000046255 00000 n 
-0000046638 00000 n 
-0000047000 00000 n 
-0000047352 00000 n 
-0000047735 00000 n 
-0000048130 00000 n 
-0000048230 00000 n 
-0000048571 00000 n 
-0000048911 00000 n 
-0000049785 00000 n 
-0000049885 00000 n 
-0000050223 00000 n 
-0000050536 00000 n 
-0000050636 00000 n 
-0000050980 00000 n 
-0000051319 00000 n 
-0000051419 00000 n 
-0000051763 00000 n 
-0000052092 00000 n 
-0000052192 00000 n 
-0000052536 00000 n 
-0000052873 00000 n 
-0000052973 00000 n 
-0000053317 00000 n 
-0000053650 00000 n 
-0000053750 00000 n 
-0000054093 00000 n 
-0000054400 00000 n 
-0000054500 00000 n 
-0000054843 00000 n 
-0000055149 00000 n 
-0000055249 00000 n 
-0000055592 00000 n 
-0000055907 00000 n 
-0000056007 00000 n 
-0000056348 00000 n 
-0000056665 00000 n 
-0000056765 00000 n 
-0000057112 00000 n 
-0000057420 00000 n 
-0000057520 00000 n 
-0000057867 00000 n 
-0000058179 00000 n 
-0000058279 00000 n 
-0000058629 00000 n 
-0000058926 00000 n 
-0000059236 00000 n 
-0000059326 00000 n 
-0000059648 00000 n 
-0000059719 00000 n 
-0000062921 00000 n 
-0000065104 00000 n 
+0000019634 00000 n 
+0000020004 00000 n 
+0000020391 00000 n 
+0000020490 00000 n 
+0000020829 00000 n 
+0000021129 00000 n 
+0000021228 00000 n 
+0000021567 00000 n 
+0000021867 00000 n 
+0000021966 00000 n 
+0000022337 00000 n 
+0000022691 00000 n 
+0000022790 00000 n 
+0000023130 00000 n 
+0000023462 00000 n 
+0000023609 00000 n 
+0000024228 00000 n 
+0000024492 00000 n 
+0000025111 00000 n 
+0000025374 00000 n 
+0000025992 00000 n 
+0000026257 00000 n 
+0000026595 00000 n 
+0000026976 00000 n 
+0000027336 00000 n 
+0000027686 00000 n 
+0000028067 00000 n 
+0000028460 00000 n 
+0000028602 00000 n 
+0000028940 00000 n 
+0000029321 00000 n 
+0000029682 00000 n 
+0000030033 00000 n 
+0000030415 00000 n 
+0000030809 00000 n 
+0000030958 00000 n 
+0000031298 00000 n 
+0000031681 00000 n 
+0000032043 00000 n 
+0000032395 00000 n 
+0000032778 00000 n 
+0000033173 00000 n 
+0000033273 00000 n 
+0000033616 00000 n 
+0000033962 00000 n 
+0000034113 00000 n 
+0000034453 00000 n 
+0000034836 00000 n 
+0000035198 00000 n 
+0000035550 00000 n 
+0000035933 00000 n 
+0000036328 00000 n 
+0000036496 00000 n 
+0000036836 00000 n 
+0000037219 00000 n 
+0000037581 00000 n 
+0000037933 00000 n 
+0000038316 00000 n 
+0000038711 00000 n 
+0000038862 00000 n 
+0000039202 00000 n 
+0000039585 00000 n 
+0000039947 00000 n 
+0000040299 00000 n 
+0000040682 00000 n 
+0000041077 00000 n 
+0000041177 00000 n 
+0000041520 00000 n 
+0000041856 00000 n 
+0000042003 00000 n 
+0000042343 00000 n 
+0000042726 00000 n 
+0000043088 00000 n 
+0000043440 00000 n 
+0000043823 00000 n 
+0000044218 00000 n 
+0000044371 00000 n 
+0000044711 00000 n 
+0000045094 00000 n 
+0000045456 00000 n 
+0000045808 00000 n 
+0000046191 00000 n 
+0000046586 00000 n 
+0000046686 00000 n 
+0000047029 00000 n 
+0000047373 00000 n 
+0000047527 00000 n 
+0000047866 00000 n 
+0000048248 00000 n 
+0000048609 00000 n 
+0000048960 00000 n 
+0000049342 00000 n 
+0000049736 00000 n 
+0000049881 00000 n 
+0000050219 00000 n 
+0000050600 00000 n 
+0000050960 00000 n 
+0000051310 00000 n 
+0000051691 00000 n 
+0000052084 00000 n 
+0000052184 00000 n 
+0000052527 00000 n 
+0000052865 00000 n 
+0000053785 00000 n 
+0000053885 00000 n 
+0000054223 00000 n 
+0000054536 00000 n 
+0000054636 00000 n 
+0000054980 00000 n 
+0000055319 00000 n 
+0000055419 00000 n 
+0000055763 00000 n 
+0000056092 00000 n 
+0000056192 00000 n 
+0000056536 00000 n 
+0000056873 00000 n 
+0000056973 00000 n 
+0000057317 00000 n 
+0000057650 00000 n 
+0000057750 00000 n 
+0000058093 00000 n 
+0000058400 00000 n 
+0000058500 00000 n 
+0000058843 00000 n 
+0000059149 00000 n 
+0000059249 00000 n 
+0000059592 00000 n 
+0000059907 00000 n 
+0000060007 00000 n 
+0000060348 00000 n 
+0000060665 00000 n 
+0000060765 00000 n 
+0000061112 00000 n 
+0000061420 00000 n 
+0000061520 00000 n 
+0000061867 00000 n 
+0000062179 00000 n 
+0000062279 00000 n 
+0000062629 00000 n 
+0000062926 00000 n 
+0000063236 00000 n 
+0000063326 00000 n 
+0000063648 00000 n 
+0000063719 00000 n 
+0000067173 00000 n 
+0000069356 00000 n 
 trailer
 <<
 /ID 
-[<fa6575bd2ea660a1942fd8851d9b0057><fa6575bd2ea660a1942fd8851d9b0057>]
+[<4c1f317ab061186ba92099ad8d4c6463><4c1f317ab061186ba92099ad8d4c6463>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 196 0 R
-/Root 195 0 R
-/Size 201
+/Info 211 0 R
+/Root 210 0 R
+/Size 216
 >>
 startxref
-65591
+69884
 %%EOF
