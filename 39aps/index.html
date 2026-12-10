@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>39 APS Tracker</title>
+<title>39 APS SEL Hub</title>
 <style>
   body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;background:#f6f6f6;color:#222}
   form{background:#fff;padding:2rem;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.08);max-width:420px;width:calc(100% - 2rem);box-sizing:border-box}
@@ -16,7 +16,7 @@
 </head>
 <body>
 <form id="f" hidden>
-  <h1>39 APS Tracker</h1>
+  <h1>39 APS SEL Hub</h1>
   <p>This page is private. Paste the full link you were sent, or just its key.</p>
   <input id="k" autocomplete="off" placeholder="Access link or key" autofocus>
   <button>Open</button>
@@ -26,7 +26,7 @@
 const b64 = s => Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')), c => c.charCodeAt(0));
 const extractKey = s => (s.match(/k=([A-Za-z0-9_-]{43})/) || [])[1] || '';
 async function unlock(k) {
-  const { iv, ct } = await (await fetch('page.enc.json?v=1796920422949')).json();
+  const { iv, ct } = await (await fetch('page.enc.json?v=1796920595678')).json();
   const key = await crypto.subtle.importKey('raw', b64(k), 'AES-GCM', false, ['decrypt']);
   const html = new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64(iv) }, key, b64(ct)));
   try { localStorage.setItem(SK, k); } catch {}
